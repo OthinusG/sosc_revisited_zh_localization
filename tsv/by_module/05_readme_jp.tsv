@@ -1,0 +1,34 @@
+﻿stable_id	module	source_file	location	encoding	max_bytes	controls	jp	zh	en_ref
+readme/picturegate/line_001	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:1	utf-8	0		「新釈・剣の街の異邦人」でゲーム内キャラクターとして使用できる画像を取り込むピクチャーゲート機能についての解説です。		PICTUREGATE allows players to import their own custom images for custom character portraits.
+readme/picturegate/line_003	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:3	utf-8	0		・ピクチャーゲートの対象フォルダ		Here's a guide on how to do this:
+readme/picturegate/line_004	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:4	utf-8	0		- C:\\Users\\[user]\\AppData\\Roaming\\StrangerOfSwordCity\\PICTUREGATE		
+readme/picturegate/line_005	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:5	utf-8	0		- 01-24の番号順で表示されているサブフォルダ内に分けて対象画像を収納してください。ピクチャーゲートの最大フォルダ/キャラクター数は24で、それ以外のフォルダ名では画像の取り込み対象となりません。		You'll want to go to the folder location:
+readme/picturegate/line_006	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:6	utf-8	0		- PICTUREGATEフォルダが見当たらない場合、「新釈・剣の街の異邦人」の初回起動後にPICTUREGATEフォルダが作成されます。		C:\\Users\\[user]\\AppData\\Roaming\\StrangerOfSwordCity\\PICTUREGATE
+readme/picturegate/line_008	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:8	utf-8	0		・画像ファイルの概要		Every folder needs to have 6 images with a specific name. These images also need to have a specific width and height. (Please refer to the image sizes below) Also, please note that each folder is a different character but the name of the files will be the same in every folder.
+readme/picturegate/line_009	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:9	utf-8	0		- 対象となるフォルダ内には、特定の名称を持つ6種類のPNG画像ファイルが必要です。		
+readme/picturegate/line_010	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:10	utf-8	0		- 特定の幅・高さでなければなりません。		In the ImageExample folder you can see how the images should look like to have the best fit.
+readme/picturegate/line_011	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:11	utf-8	0		- 32ビットでなければなりません。 *1		
+readme/picturegate/line_012	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:12	utf-8	0		- 透過PNGファイルの使用をお勧めします（白い背景はゲーム内でも白く表示されます）。		Make sure that these images are all 32-bit images, else they will fail. Most PNG files are 32-bit.
+readme/picturegate/line_014	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:14	utf-8	0		・画像ファイルの名称・サイズ		- right click the image
+readme/picturegate/line_015	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:15	utf-8	0		- 以下のファイル名を使用してください。		- click on properties
+readme/picturegate/line_016	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:16	utf-8	0		  pcb.png: 幅 1078, 高さ 1040: キャラクター選択時に左側に表示されるイメージです。		- select the Details tab
+readme/picturegate/line_017	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:17	utf-8	0		  pcc.png: 幅  552, 高さ  600: 戦闘時の操作画面で表示されます。		- Bit depth should be 32
+readme/picturegate/line_018	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:18	utf-8	0		  pcf.png: 幅  160, 高さ   56: キャラクター選択時に小さく表示されます。		
+readme/picturegate/line_019	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:19	utf-8	0		  pcl.png: 幅  316, 高さ  300: 選択されたキャラクターの周りに表示されるグロー効果です。		If your image is not 32 bit, we recommend using an image editor to convert the file. (EX: Paint 3D or https://www.getpaint.net/ )
+readme/picturegate/line_020	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:20	utf-8	0		  pcm.png: 幅  244, 高さ  368: パーティ登録時のキャラクターに表示されます。		
+readme/picturegate/line_021	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:21	utf-8	0		  pcs.png: 幅  112, 高さ  254: キャラクター作成時に右側に小さく表示されます。		We also recommend using an image with a transparent background. (Images with white backgrounds will show in-game.)
+readme/picturegate/line_022	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:22	utf-8	0		- どのフォルダであっても上記6つのファイル名でファイルが収納される必要があります。		
+readme/picturegate/line_024	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:24	utf-8	0		・ImageExampleフォルダ内で画像ファイルの例をご覧いただけます。		pcc.png --> width: 552, height: 600 --> Image that will be seen in battle and while navigating
+readme/picturegate/line_026	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:26	utf-8	0		*1		pcl.png --> width: 316, height: 300 --> Image that represents the glow around a selected character
+readme/picturegate/line_027	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:27	utf-8	0		殆どのPNGファイルは32ビットです。		pcm.png --> width: 244, height: 368 --> Image that is seen in the character card when registering the party
+readme/picturegate/line_028	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:28	utf-8	0		画像ファイルが32ビットであるかどうか確認するには：		pcs.png --> width: 112, height: 254 --> Image that is also seen in the character creation but in the little cards on the right
+readme/picturegate/line_029	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:29	utf-8	0		- 画像ファイルを右クリック		
+readme/picturegate/line_030	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:30	utf-8	0		- プロパティをクリック		Additional notes:
+readme/picturegate/line_031	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:31	utf-8	0		- 詳細タブをクリック		Please use 01-24 subfolders to contain images. Maximum number of folders/characters with this PICTUREGATE is 24, and using any other names for the folders won't allow the game to import images.
+readme/picturegate/line_032	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:32	utf-8	0		- ビットの深さの値が32であれば、32ビットの画像ファイルで、そのまま使用できます。		
+readme/picturegate/line_034	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:34	utf-8	0		もし32ビットでない場合は、以下の手順で32ビットに変換できます：		
+readme/picturegate/line_035	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:35	utf-8	0		- Windowsアクセサリでペイントを開きます。		
+readme/picturegate/line_036	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:36	utf-8	0		- 対象の画像ファイルをペイント上にドラッグします。		
+readme/picturegate/line_037	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:37	utf-8	0		- メニュー > ファイル > 名前を付けて保存		
+readme/picturegate/line_038	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:38	utf-8	0		- PNG画像		
+readme/picturegate/line_039	05_readme_jp	romfs_v101/graphic/PICTUREGATE/ReadMe_jp.txt	line:39	utf-8	0		- 保存		

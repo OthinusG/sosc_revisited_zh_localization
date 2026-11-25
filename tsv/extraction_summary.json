@@ -1,0 +1,42 @@
+{
+  "game": "新釈・剣の街の異邦人 ～黒の宮殿～ (Stranger of Sword City Revisited) Switch v1.0.1",
+  "title_id": "0100A4B0197FE000 (UPD 0100A4B0197FE800 v65536)",
+  "total_records": 25107,
+  "total_jp_chars": 351592,
+  "module_counts": {
+    "01_eventtext_jp": 18429,
+    "02_tablepack_jp": 4661,
+    "03_tutorial_jp": 656,
+    "04_main_exe_ui_jp": 1328,
+    "05_readme_jp": 33
+  },
+  "tablepack_counts": {
+    "board.dat": 271,
+    "class.dat": 99,
+    "enemy.dat": 1264,
+    "floor.dat": 264,
+    "item.dat": 2136,
+    "pskill.dat": 96,
+    "race.dat": 15,
+    "skill.dat": 232,
+    "skillTree.dat": 72,
+    "spell.dat": 200,
+    "preset.dat": 12
+  },
+  "source_sha256": {
+    "romfs_v101\\event\\eventtext_jp.txt": "d22a195ce8f4373216b1af04667709f9be17c829a4a1d2f792dd8f0c6223f731",
+    "romfs_v101\\table\\tablepack_jp.hed": "4c21c023677e0a0d21d5bd8a9a84475ef208f9492ccc375e1947b8480ae4cc9a",
+    "romfs_v101\\table\\tablepack_jp.dat": "0e3851f2fed7e6b911a706b39c6b74b7e97a90c004397e779f6d826cec3ef1b6",
+    "romfs_v101\\help\\tutorial_jp.dat": "5d71369db4f7e71de245e980eb39ff2a451270996e3a368606b185467d936685",
+    "romfs_v101\\help\\tutorial_en.dat": "c341818620bc7f82ad916f674c7c184ef69c8c25154bbba58c075e160d0cfabf",
+    "exefs_v101\\main_dec.bin": "88f9e20bf6bad7eb1e9d7724359f83482f4dd55c83bd3c46d7ef17a3e162368d",
+    "romfs_v101\\graphic\\PICTUREGATE\\ReadMe_jp.txt": "ef0160f9ed113dffe497236220e363e11b0fd12eb71e35b2955901b937eb3f98",
+    "romfs_v101\\graphic\\PICTUREGATE\\ReadMe_en.txt": "3e6d86af3a1c4a7232a7c82fdcb57032c587c5cfd6dce84281b27d48c8e827bf"
+  },
+  "outputs": {
+    "master_tsv": "E:\\Zcode\\swordcity\\extract\\text_bilingual\\swordcity_full_text_bilingual_jp_zh.tsv",
+    "master_json": "E:\\Zcode\\swordcity\\extract\\text_bilingual\\swordcity_full_text_bilingual_jp_zh.json",
+    "by_module_dir": "E:\\Zcode\\swordcity\\extract\\text_bilingual\\by_module",
+    "tablepack_dec_dir": "E:\\Zcode\\swordcity\\extract\\tablepack_jp_dec"
+  }
+}

@@ -1,0 +1,657 @@
+﻿stable_id	module	source_file	location	encoding	max_bytes	controls	jp	zh	en_ref
+tutorial/page_000/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:0;eid:0;line:0	cp932	0		◆０１：団員便覧（チュートリアル）について		◆01：Member Guide
+tutorial/page_000/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:0;eid:0;line:2	cp932	0	@3r @0r	@3r団員便覧@0rは異邦人ギルドに所属する異邦人に向けた専用の手引書です。		The @3rMember Guide@0r is a special manual for Strangers who have joined the
+tutorial/page_000/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:0;eid:0;line:3	cp932	0	@3r @0r @3r @0r @3r @0r	@3r団員の作成方法@0rや@3rパーティの編成@0r、@3r探索@0r等で困った時に閲覧しましょう。		Strangers Guild. Take a look if you're having trouble using @3rCreating Member@0r,
+tutorial/page_001/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:1;eid:0;line:0	cp932	0		◆０２：まず何をすればいいの？		◆02：What should I do first?
+tutorial/page_001/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:1;eid:0;line:2	cp932	0	@3r @0r	まずは@3rパーティ@0rを作成しましょう。		First, create a @3rParty@0r.
+tutorial/page_001/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:1;eid:0;line:4	cp932	0	@3r @0r @3r @0r	ダンジョンＲＰＧ初心者の方は、予め登録されている@3r団員@0r（@3rキャラクター@0rの事）を		For those who are new to dungeon RPGs, the default @3rMembers@0r (the @3rCharacters@0r)
+tutorial/page_001/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:1;eid:0;line:5	cp932	0	@3r @0r @3r @0r	お勧めします。〔@3r居住区@0r→@3r編成@0r〕から登録済みの団員をパーティに加えましょう。		are recommended. Go to 〔@3rBase@0r→@3rEdit@0r〕 and assign the default members
+tutorial/page_001/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:1;eid:0;line:6	cp932	0		なお登録済みの団員の容姿、ボイス、名前は後から変更可能です。		to a party. You can change the members' looks, voices, and name afterward.
+tutorial/page_001/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:1;eid:0;line:8	cp932	0	@3r @0r @3r @0r @3r @0r	オリジナルの@3r団員@0rを作る場合は、〔@3r団長室@0r→@3r登録@0r〕から団員を作成してください。		If you are creating an original @3rMember@0r, go to 〔@3rLeaders Room@0r→@3rRegister@0r〕
+tutorial/page_001/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:1;eid:0;line:9	cp932	0	@3r @0r @3r @0r	団員を作成（６人が通常）したら、〔@3r居住区@0r→@3r編成@0r〕からパーティに加えます。		and create the member. After you create the members (6), go to
+tutorial/page_001/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:1;eid:0;line:10	cp932	0	@3r @0r	（@3r登録@0rからもパーティへの加入・待機は行うことができます。）		〔@3rBase@0r→@3rEdit@0r〕 to assign them to your party. (You can also assign or put
+tutorial/page_001/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:1;eid:0;line:12	cp932	0	@3r @0r @3r @0r	その後は@3rギルド回廊@0rで待つ、キョウの指示にしたがって@3r鉄の廟@0rへ出発しましょう。		After that, wait at the @3rGuild@0r and dispatch to the @3rMausoleum of Metal@0r,
+tutorial/page_002/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:2;eid:0;line:0	cp932	0		◆０３：団員の登録		◆03：Register Members
+tutorial/page_002/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:2;eid:0;line:2	cp932	0	@3r @0r @3r @0r	@3r団員@0r（@3rキャラクター@0r）を作りましょう。		Let's create a @3rMember@0r (@3rCharacter@0r).
+tutorial/page_002/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:2;eid:0;line:4	cp932	0	@3r @3r @0r @3r @0r	団員の作成は〔@3r@3r団長室@0r→@3r登録@0r〕から行えます。		Go to 〔@3rLeaders Room@0r→@3rRegister@0r〕 to create members.
+tutorial/page_002/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:2;eid:0;line:5	cp932	0	@3r @0r @3r @0r	最初に登録する@3r５名@0rまでは@3r装備が無料で支給@0rされます。		The first @3r5@0r registered members will be @3rgiven free equipment@0r.
+tutorial/page_002/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:2;eid:0;line:7	cp932	0	@3r @3r @0r @3r @0r	登録済みの団員の情報の変更は、〔@3r@3r団長室@0r→@3r管理@0r〕から行えます。		To change a registered member's information, go to 〔@3rLeaders Room@0r→@3rManage@0r〕.
+tutorial/page_002/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:2;eid:0;line:8	cp932	0	@3r @0r @3r @0r @3r @0r	@3r容姿@0r・@3rボイス@0r・@3r名前@0rのみ、再編集が可能です。		@3rPortrait@0r, @3rVoice@0r, and @3rName@0r can be changed.
+tutorial/page_002/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:2;eid:0;line:10	cp932	0	@3r @0r @3r @0r @3r @0r @3r @0r @3r @0r	作成した団員は〔@3r団長室@0r→@3r登録@0r／@3r管理@0r〕、または〔@3r居住区@0r→@3r編成@0r〕から		Assign members to the @3rParty@0r with 〔@3rLeaders Room@0r→@3rRegister@0r/@3rManage@0r〕
+tutorial/page_002/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:2;eid:0;line:11	cp932	0	@3r @0r	@3rパーティ@0rに追加しましょう。１パーティは最大６名の団員で構成されます。		or 〔@3rBase@0r→@3rEdit@0r〕. A party consists 6 members.
+tutorial/page_003/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:3;eid:1;line:0	cp932	0		　０３－Ａ：団員登録チャート		　03-A：Member Register Chart
+tutorial/page_003/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:3;eid:1;line:2	cp932	0		団員は以下のような流れで作成します。		The following is a flowchart for creating members.
+tutorial/page_003/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:3;eid:1;line:4	cp932	0		　　［団員登録チャート］		　　［Member Registration Chart］
+tutorial/page_003/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:3;eid:1;line:5	cp932	0	@3r @0r	　　　@①〔@3r容姿・性別の決定@0r（選択）〕		　　　1.〔@3rSelect Portrait/Sex@0r〕
+tutorial/page_003/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:3;eid:1;line:6	cp932	0	@3r @0r	　　　@②〔@3r年齢の決定@0r（選択）〕		　　　2.〔@3rSelect Age@0r〕
+tutorial/page_003/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:3;eid:1;line:7	cp932	0	@3r @0r	　　　@③〔@3r種族の決定@0r（選択）〕		　　　3.〔@3rSelect Race@0r〕
+tutorial/page_003/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:3;eid:1;line:8	cp932	0	@3r @0r	　　　@④〔@3r才能の決定@0r（選択）〕		　　　4.〔@3rSelect Talent@0r〕
+tutorial/page_003/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:3;eid:1;line:9	cp932	0	@3r @0r	　　　⑤〔@3r特性値ボーナスポイントの割り振り@0r〕		　　　5.〔@3rDistribute Bonus Points@0r〕
+tutorial/page_003/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:3;eid:1;line:10	cp932	0	@3r @0r	　　　⑥〔@3rクラスの決定@0r（選択）〕		　　　6.〔@3rSelect Class@0r〕
+tutorial/page_003/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:3;eid:1;line:11	cp932	0	@3r @0r	　　　⑦〔@3rボイスの決定@0r（選択）〕		　　　7.〔@3rSelect Voice@0r〕
+tutorial/page_003/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:3;eid:1;line:12	cp932	0	@3r @0r	　　　⑧〔@3r名前・愛称の決定@0r（文字入力）〕		　　　8.〔@3rSelect Name/Nickname@0r〕
+tutorial/page_004/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:4;eid:1;line:0	cp932	0		　０３－Ｂ：容姿・性別		　03-B：Portrait/Sex
+tutorial/page_004/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:4;eid:1;line:2	cp932	0	@3r @0r	〔@3r容姿@0r〕　※変更可能		〔@3rPortrait@0r〕　※Can be changed
+tutorial/page_004/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:4;eid:1;line:3	cp932	0		　団員の外見です。ゲームの進行に影響はありません。		How the member looks. It will not affect gameplay.
+tutorial/page_004/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:4;eid:1;line:4	cp932	0		　性別・種族・年齢・クラスなどとは関係なく、自由に選択できます。		You can freely select a look regardless of sex, race, age, or class.
+tutorial/page_004/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:4;eid:1;line:6	cp932	0	@3r @0r @3r @0r	〔@3r性別@0r〕　@3r※変更不可能@0r		〔@3rSex@0r〕　@3r※Cannot be changed@0r
+tutorial/page_004/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:4;eid:1;line:7	cp932	0		　団員の性別です。		The sex of the member.
+tutorial/page_004/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:4;eid:1;line:8	cp932	0		　性別による能力・装備可能なアイテムなどの違いは一切ありません。		There is no difference in ability or equipable items.
+tutorial/page_004/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:4;eid:1;line:9	cp932	0		　主人公の性別によっては、一部の選択肢などに変化があります。		Some dialogue will be changed according to the selected sex.
+tutorial/page_005/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:5;eid:1;line:0	cp932	0		　０３－Ｃ：年齢		　03-C：Age
+tutorial/page_005/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:5;eid:1;line:2	cp932	0	@3r @0r @3r @0r	〔@3r年齢@0r〕　@3r※変更不可能@0r		〔@3rAge@0r〕　@3r※Cannot be changed@0r
+tutorial/page_005/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:5;eid:1;line:3	cp932	0		　この世界に来た時の団員の年齢です。		　The age of a member when they come to this world.
+tutorial/page_005/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:5;eid:1;line:4	cp932	0		　年齢は以下のような影響を及ぼします。		　Age affects the following criteria
+tutorial/page_005/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:5;eid:1;line:6	cp932	0	@3r @0r	・@3r生命点とボーナスポイント@0r		・@3rLife Points and Bonus Points@0r
+tutorial/page_005/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:5;eid:1;line:7	cp932	0	@3r @0r @3r @0r	　　年齢が@3r高い@0rほど、最大生命点が@3r低く@0rなります。		　　The @3rhigher@0r the age, the @3rlower@0r the maximum Life Points will be.
+tutorial/page_005/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:5;eid:1;line:8	cp932	0	@3r @0r @3r @0r	　　反対に年齢が@3r高い@0rほど、@3rボーナスポイントの最低値が高く@0rなります。		　　But the @3rhigher@0r the age, the @3rhigher the maximum Bonus Points@0r will be.
+tutorial/page_005/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:5;eid:1;line:9	cp932	0		　　たとえば６０歳以上に設定すると、生命点は１点となります。		　　For example, if a member is 60 years old, their LP will be 1.
+tutorial/page_005/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:5;eid:1;line:10	cp932	0	@3r @0r	　　これは、たった１度死亡しただけで直ちに@3r消滅@0rする事を意味します。		　　This means dying one time will immediately make the member @3rvanish@0r.
+tutorial/page_005/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:5;eid:1;line:12	cp932	0	@3r @0r	・@3r蘇生と療養にかかる時間と料金@0r		・@3rReviving and Recovery@0r
+tutorial/page_006/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:6;eid:1;line:0	cp932	0		　０３－Ｄ：種族		　03-D：Race
+tutorial/page_006/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:6;eid:1;line:2	cp932	0	@3r @0r @3r @0r	〔@3r種族@0r〕　@3r※変更不可能@0r		〔@3rRace@0r〕　@3r※Cannot be changed@0r
+tutorial/page_006/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:6;eid:1;line:3	cp932	0		　団員の種族です。すべての異邦人は元は人間ですが、この世界に来た時に		　This is the race of the member. The souls of all Strangers are human, but
+tutorial/page_006/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:6;eid:1;line:4	cp932	0		　様々な姿に変化しています。種族は５種類あり、初期特性値が異なります。		　when they arrive in this world, they change their form. There are 5 races,
+tutorial/page_006/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:6;eid:1;line:5	cp932	0		　種族による装備アイテムの制限はありません。		　and their base stats vary. There are no limits to what a race can equip.
+tutorial/page_006/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:6;eid:1;line:7	cp932	0	@3r @0r	　@3rタフに戦いたい団員@0rにおすすめの種族		　@3rRace that fights hard@0r
+tutorial/page_006/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:6;eid:1;line:8	cp932	0		　　　⇒ドワーフ		　　　⇒Dwarf
+tutorial/page_006/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:6;eid:1;line:9	cp932	0	@3r @0r	　@3rテクニカルに戦いたい団員@0rにおすすめの種族		　@3rRace that fights skillfully@0r
+tutorial/page_006/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:6;eid:1;line:10	cp932	0		　　　⇒ネイ		　　　⇒Ney
+tutorial/page_006/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:6;eid:1;line:11	cp932	0	@3r @0r	　@3rスペルを使いたい団員@0rにおすすめの種族		　@3rRace that uses spells@0r
+tutorial/page_006/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:6;eid:1;line:12	cp932	0		　　　⇒エルフ／ミグミィ		　　　⇒Elf/Migmy
+tutorial/page_007/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:7;eid:1;line:0	cp932	0		　０３－Ｅ：才能		　03-E：Talent
+tutorial/page_007/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:7;eid:1;line:2	cp932	0	@3r @0r @3r @0r	〔@3r才能@0r〕　@3r※変更不可能@0r		〔@3rTalent@0r〕　@3r※Cannot be changed@0r
+tutorial/page_007/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:7;eid:1;line:3	cp932	0		　団員の才能です。		　This is the member's talent.
+tutorial/page_007/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:7;eid:1;line:4	cp932	0		　種族ごとに初期設定がありますが、自由に編集することができます。		　The default differs by race, but you can change it.
+tutorial/page_007/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:7;eid:1;line:5	cp932	0	@3r @0r	　@3r選ばれし者@0rは主人公限定の才能となります。		　@3rChosen One@0r is a talent exclusively for the main character.
+tutorial/page_007/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:7;eid:1;line:7	cp932	0	@3r @0r	　@3r選ばれし者@0r　‐　純血晶を扱う能力・無限の生命点		　@3rChosen One@0r ‐ Ability to use Blood Crystals/Infinite Life Points
+tutorial/page_007/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:7;eid:1;line:8	cp932	0	@3r @0r	　@3r武運@0r　　　　‐　敵の奇襲を高確率で回避・ボーナスポイント＋３		　@3rFortunate@0r ‐ Evade enemy ambush at a high rate/Bonus Point +3
+tutorial/page_007/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:7;eid:1;line:9	cp932	0	@3r @0r	　@3r豊かな教養@0r　‐　アイテムの鑑定・敵の識別能力にボーナス		　@3rEducated@0r ‐ Examine items/Bonus for enemy identification abilities
+tutorial/page_007/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:7;eid:1;line:10	cp932	0	@3r @0r	　@3r不屈の肉体@0r　‐　致命と麻痺（状態異常ゾーンは除く）の状態異常を完全防御		　@3rInvincible@0r ‐ Immune to Criticals and Paralyze (except Ailment Zones)
+tutorial/page_007/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:7;eid:1;line:11	cp932	0	@3r @0r	　@3r宝探しの勘@0r　‐　宝箱の罠の調査能力にボーナス		　@3rIntuition@0r ‐ Bonus for identifying traps on treasure boxes
+tutorial/page_007/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:7;eid:1;line:12	cp932	0	@3r @0r	　@3r野生の瞳@0r　　‐　迷宮内に隠されている物の発見能力にボーナス		　@3rWild Eyes@0r ‐ Bonus to discovering hidden secrets in the labyrinth
+tutorial/page_008/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:8;eid:1;line:0	cp932	0		　０３－Ｆ：特性値		　03-F：Skill Points
+tutorial/page_008/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:8;eid:1;line:2	cp932	0	@3r @0r @3r @0r	〔@3r特性値@0r〕　@3r※変更不可能@0r		〔@3rSkill Points@0r〕　@3r※Cannot be changed@0r
+tutorial/page_008/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:8;eid:1;line:3	cp932	0		　団員の能力値です。		The stats of the members.
+tutorial/page_008/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:8;eid:1;line:5	cp932	0	@3r @0r	　@3rＳＴＲ（腕力）@0r　：武器での攻撃の威力に影響		　@3rSTR（Strength）@0r：Affects the impact of weapon attacks
+tutorial/page_008/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:8;eid:1;line:6	cp932	0	@3r @0r	　@3rＩＮＴ（知性）@0r　：ウィザードスペルの効果・最大ＭＰに影響		　@3rINT（Intelligence）@0r：Affects Wizard spells and Max MP
+tutorial/page_008/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:8;eid:1;line:7	cp932	0	@3r @0r	　@3rＰＩＥ（信仰心）@0r：クレリックスペルの効果・最大ＭＰに影響		　@3rPIE（Piety）@0r：Affects Cleric spells and Max MP
+tutorial/page_008/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:8;eid:1;line:8	cp932	0	@3r @0r	　@3rＶＩＴ（体力）@0r　：最大ＨＰなどに影響		　@3rVIT（Vitality）@0r：Affects Max HP
+tutorial/page_008/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:8;eid:1;line:9	cp932	0	@3r @0r	　@3rＡＧＩ（敏捷性）@0r：命中や回避・攻撃順・逆手の攻撃力ペナルティに影響		　@3rAGI（Agility）@0r：Affects Hit, Avoid, initiative, and Off Hand Penalties
+tutorial/page_008/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:8;eid:1;line:10	cp932	0	@3r @0r	　@3rＬＵＣ（運）@0r　　：様々な場面に影響		　@3rLUC（Luck）@0r：Affects multiple situations
+tutorial/page_008/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:8;eid:1;line:12	cp932	0	@3r @0r	　特性値はレベルアップと@3r特性値の結晶@0rの使用によって上昇します。		　Raise your Skill Points by leveling up and using @3rSkill Point Crystals@0r.
+tutorial/page_009/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:9;eid:1;line:0	cp932	0		　０３－Ｇ：クラス		　03-G：Class
+tutorial/page_009/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:9;eid:1;line:2	cp932	0	@3r @0r @3r @0r	〔@3rクラス@0r〕　@3r※変更不可能　ただし転職は可能@0r		〔@3rClass@0r〕　@3r※Cannot be changed, except through class change@0r
+tutorial/page_009/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:9;eid:1;line:3	cp932	0		　団員のクラス（職業）です。		　Member's class (Job).
+tutorial/page_009/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:9;eid:1;line:4	cp932	0	@3r @0r	　クラスの選択時に種族・性別・特性値などの@3r制限は一切ありません@0r。		　@3rThere are no restrictions@0r when selecting Race, Sex, or Skill Points.
+tutorial/page_009/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:9;eid:1;line:5	cp932	0	@3r @0r	　ただし@3rフリーマン@0rの団員はパーティに編成できないので注意してください。		　Please note, however, that you cannot put @3rFreeman@0r members in your party.
+tutorial/page_010/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:10;eid:1;line:0	cp932	0		　０３－Ｈ：ボイス		　03-H：Voice
+tutorial/page_010/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:10;eid:1;line:2	cp932	0	@3r @0r	〔@3rボイス@0r〕　※変更可能		〔@3rVoice@0r〕　※Can be changed
+tutorial/page_010/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:10;eid:1;line:3	cp932	0		　団員の声です。		　Voice of the member.
+tutorial/page_010/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:10;eid:1;line:4	cp932	0		　男性・女性のボイスが存在しますが、性別に関係なく設定可能です。		　There are male and female voices, but there are no restrictions.
+tutorial/page_011/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:11;eid:1;line:0	cp932	0		　０３－Ｉ：名前・愛称		　03-I：Name/Nickname
+tutorial/page_011/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:11;eid:1;line:2	cp932	0	@3r @0r	〔@3r名前@0r〕　※変更可能		〔@3rName@0r〕　※Can be changed
+tutorial/page_011/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:11;eid:1;line:3	cp932	0		　団員のフルネームです（最大１８文字）。		　The full name of the member (Max 30 characters).
+tutorial/page_011/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:11;eid:1;line:5	cp932	0	@3r @0r	〔@3r愛称@0r〕　※変更可能		〔@3rNickname@0r〕　※Can be changed
+tutorial/page_011/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:11;eid:1;line:6	cp932	0		　団員の呼び名です（最大６文字）。		　Nickname of the member (maximum of 10 characters).
+tutorial/page_011/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:11;eid:1;line:7	cp932	0		　ゲーム内のほとんどの場面では愛称が使用されます。		　Nicknames will be used in most situations in the game.
+tutorial/page_012/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:12;eid:1;line:0	cp932	0		　０３－Ｊ：素性		　03-J：Feature
+tutorial/page_012/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:12;eid:1;line:2	cp932	0	@3r @0r @3r @0r	〔@3r素性@0r〕　@3r※変更不可能@0r		〔@3rFeature@0r〕　@3r※Cannot be changed@0r
+tutorial/page_012/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:12;eid:1;line:3	cp932	0		　団員に特別な素性を選択できます。		　You can give your members a special feature.
+tutorial/page_012/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:12;eid:1;line:4	cp932	0		　団員は選ばれた素性に合ったスキルを最初から習得します。		　They will be able to learn skills related to that feature first.
+tutorial/page_012/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:12;eid:1;line:5	cp932	0		　選択しないこともできます。		　You can also choose not to give them a feature.
+tutorial/page_012/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:12;eid:1;line:7	cp932	0		　選べる素性はクラスによって異なります。		　Different features are available to different classes.
+tutorial/page_013/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:13;eid:0;line:0	cp932	0		◆０４：キャラクターの情報		◆04：Character Information
+tutorial/page_013/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:13;eid:0;line:2	cp932	0	@3r @0r @3r @0r @3r @0r	@3r団員@0r（@3rキャラクター@0r）の情報は@3r団員ステータス@0rで確認できます。		You can check @3rMember@0r(@3rCharacter@0r)information at @3rMember Status@0r.
+tutorial/page_013/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:13;eid:0;line:4	cp932	0	@3r @0r	〔@3r団員ステータスの呼び出し@0r〕		〔@3rHow to bring up Member Status@0r〕
+tutorial/page_013/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:13;eid:0;line:5	cp932	0	@3r @0r @3r @0r @3r @0r @3r @0r	　・@3r△ボタン@0rで@3rパーティメニュー@0rを表示し、@3rＰａｒｔｙ@0rから@3r団員@0rを選択		　・Display the @3rParty Menu@0r with @3r△ button@0r and select @3rParty@0r
+tutorial/page_013/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:13;eid:0;line:6	cp932	0	@3r @0r	　・または、@3r④ボタン@0rで呼び出し		　・Or bring it up with the @3r④ button@0r
+tutorial/page_013/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:13;eid:0;line:8	cp932	0	@3r @0r	　団員ステータスは@3rＬ・Ｒ@0rで他の団員に切り替え可能です。		　You can switch members with @3rL/R@0r.
+tutorial/page_014/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:14;eid:1;line:0	cp932	0		　０４－Ａ：攻撃・防御スタッツ－Ⅰ（Ｈｉｔ／Ａｖｏｉｄ他）		　04-A：Attack/Defense Stats - I (Hit/Avoid)
+tutorial/page_014/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:14;eid:1;line:2	cp932	0		団員ステータス、アイテムのデータに表示される、		An explanation of the stats listed in Member Status
+tutorial/page_014/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:14;eid:1;line:3	cp932	0	@3r @0r @3r @0r @3r @0r @3r @0r	@3rＨｉｔ@0r・@3rＡｖｏｉｄ@0r・@3rＡｔｔａｃｋ@0r・@3rＤｅｆｅｎｓｅ@0rは以下を表します。		@3rHit@0r, @3rAvoid@0r, @3rAttack@0r, and @3rDefense@0r, are listed below.
+tutorial/page_014/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:14;eid:1;line:5	cp932	0	@3r @0r @3r @0r	　［@3rＨｉｔ / ＨＴ@0r（@3r命中@0r）］		　［@3rHit/HT@0r(@3rAccuracy@0r)］
+tutorial/page_014/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:14;eid:1;line:6	cp932	0	@3r @0r	　　命中を表しています。@3r高い程@0r、敵に攻撃が命中しやすくなります。		　　Indicates accuracy. The @3rhigher@0r it is, the more likely you will hit.
+tutorial/page_014/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:14;eid:1;line:7	cp932	0	@3r @0r @3r @0r	　［@3rＡｖｏｉｄ / ＡＶ@0r（@3r回避@0r）］		　［@3rAvoid/AV@0r(@3rEvasion@0r)］
+tutorial/page_014/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:14;eid:1;line:8	cp932	0	@3r @0r	　　回避を表しています。@3r高い程@0r、敵の攻撃を回避しやすくなります。		　　Indicates evasion. The @3rhigher@0r it is, the more likely you will evade.
+tutorial/page_014/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:14;eid:1;line:9	cp932	0	@3r @0r @3r @0r	　［@3rＡｔｔａｃｋ@0r（@3r攻撃@0r）］		　［@3rAttack@0r(@3rAttack@0r)］
+tutorial/page_014/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:14;eid:1;line:10	cp932	0		　　武器を装備している際の攻撃力です。「@×」以降は攻撃回数を表します。		　　Strength with a weapon equipped. @3r@×@0r indicates the number of attacks.
+tutorial/page_014/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:14;eid:1;line:11	cp932	0		　　攻撃回数は武器依存です。レベル・クラスによる成長・制限はありません。		　　The number of attacks depends on the weapon, not Class or Level.
+tutorial/page_014/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:14;eid:1;line:12	cp932	0	@3r @0r @3r @0r	　［@3rＤｅｆｅｎｓｅ@0r（@3r防御@0r）］		　［@3rDefense@0r(@3rDefense@0r)］
+tutorial/page_015/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:15;eid:1;line:0	cp932	0		　０４－Ｂ：攻撃・防御スタッツ－Ⅱ（Ｐｅｎａｌｔｙ／Ｄ．Ｒｅｄｕｃｅ）		　04-B：Attack/Defense Stats - II (Penalty/Absorb)
+tutorial/page_015/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:15;eid:1;line:2	cp932	0		団員ステータス、アイテムのデータに表示される、		An explanation of the stats listed in Member Status and Item Data
+tutorial/page_015/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:15;eid:1;line:3	cp932	0	@3r @0r @3r @0r	@3rＰｅｎａｌｔｙ@0r・@3rＤａｍａｇｅ Ｒｅｄｕｃｅ@0rは以下を表します。		@3rPenalty@0r and @3rAbsorb@0r are listed below.
+tutorial/page_015/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:15;eid:1;line:5	cp932	0	@3r @0r @3r @0r	　［@3rＰｅｎａｌｔｙ@0r（@3r逆手攻撃力ペナルティ@0r）］		　［@3rPenalty@0r(@3rOff Hand Penalty@0r)］
+tutorial/page_015/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:15;eid:1;line:6	cp932	0	@3r @0r	　　逆手（@3rＯｆｆ　Ｈａｎｄ@0r）に装備した武器の攻撃力に対するペナルティです。		　　The strength penalty for using a weapon in the Off Hand (@3rOff Hand@0r).
+tutorial/page_015/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:15;eid:1;line:7	cp932	0		　　数値％分、最終的な攻撃力が減少しています。		　　Attack points will reduce accordingly.
+tutorial/page_015/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:15;eid:1;line:8	cp932	0		　　ＡＧＩが高い程、ペナルティは小さくなります。		　　The higher your AGI, the lower the penalty.
+tutorial/page_015/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:15;eid:1;line:9	cp932	0	@3r @0r	　　ただしファイターのスキル@3rゴッドアーム@0rを習得している団員のみ		　　Special exception For Fighters with the @3rGod Arm@0r Skill,
+tutorial/page_015/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:15;eid:1;line:10	cp932	0		　　ＳＴＲが高い程、ペナルティは小さくなります。		　　the higher their STR, the lower the penalty.
+tutorial/page_015/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:15;eid:1;line:11	cp932	0	@3r @0r @3r @0r	　［@3rＤａｍａｇｅ Ｒｅｄｕｃｅ@0r（@3rダメージ軽減率@0r）］		　［@3rAbsorb@0r(@3rDamage Reduction Rate@0r)］
+tutorial/page_015/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:15;eid:1;line:12	cp932	0		　　数値％分、物理的なダメージをカットします。		　　Physical damage received will be cut accordingly.
+tutorial/page_016/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:16;eid:1;line:0	cp932	0		　０４－Ｃ：補助効果（Ｅｎｈａｎｃｅｍｅｎｔ）		　04-C：Support Effect (Enhancement)
+tutorial/page_016/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:16;eid:1;line:2	cp932	0	@3r @0r	団員ステータス、アイテムのデータに表示される、@3rＲｅｓｉｓｔａｎｃｅ@0r・		An explanation of the stats listed in Member Status and Item Data
+tutorial/page_016/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:16;eid:1;line:3	cp932	0	@3r @0r @3r @0r	@3rＳｐｅｌｌ　Ｅｎｈａｎｃｅ@0r・@3rＳｐｅｌｌ　Ｄｅｆｅｎｓｅ@0rは以下を表します。		@3rSpell Enhancement@0r and @3rSpell Resistance@0r are listed below.
+tutorial/page_016/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:16;eid:1;line:5	cp932	0	@3r @0r @3r @0r	　［@3rＲｅｓｉｓｔａｎｃｅ / Ｒｓｔ@0r（@3r特殊防御ボーナス@0r）］		　［@3rResistance/Rst@0r(@3rSpecial Defense Bonus@0r)］
+tutorial/page_016/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:16;eid:1;line:6	cp932	0		　　様々な状態異常を引き起こす敵の特殊攻撃に対する防御ボーナスです。		　　A defense bonus against enemy attacks that cause status effects.
+tutorial/page_016/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:16;eid:1;line:7	cp932	0	@3r @0r	　　@3r高い程@0r、状態異常にかかりにくくなります。		　　The @3rhigher@0r it is, the lower the chance of getting a status effect.
+tutorial/page_016/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:16;eid:1;line:8	cp932	0	@3r @0r @3r @0r	　［@3rＳｐｅｌｌ　Ｄｅｆｅｎｃｓｅ / ＳｐＤ@0r（@3r魔法防御ボーナス@0r）］		　［@3rSpell Resistance/Srs@0r(@3rMagic Defense Bonus@0r)］
+tutorial/page_016/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:16;eid:1;line:9	cp932	0		　　魔法ダメージに対する防御ボーナスです。		　　Defense bonus against magical damage.
+tutorial/page_016/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:16;eid:1;line:10	cp932	0	@3r @0r @3r @0r	　［@3rＳｐｅｌｌ　Ｅｎｈａｎｃｅ / ＳｐＥ@0r（@3r魔法攻撃ボーナス@0r）］		　［@3rSpell Enhance/Sen@0r(@3rMagic Attack Bonus@0r)］
+tutorial/page_016/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:16;eid:1;line:11	cp932	0		　　魔法攻撃への威力ボーナスです。		　　Damage bonus for magical attacks.
+tutorial/page_017/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:17;eid:1;line:0	cp932	0		　０４－Ｄ：探索能力（Ａｄｖｅｎｔｕｒｉｎｇ　ａｂｉｌｉｔｙ）		　04-D：Investigation Ability
+tutorial/page_017/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:17;eid:1;line:2	cp932	0		団員ステータス、アイテムのデータに表示される、		An explanation of the stats listed in Member Status and Item Data
+tutorial/page_017/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:17;eid:1;line:3	cp932	0	@3r @0r @3r @0r	@3rＩｄｅｎｔｉｆｙ@0r・@3rＯｐｅｎ　Ｌｏｃｋ@0rは以下を表します。		@3rIdentify@0r and @3rOpen Lock@0r are listed below.
+tutorial/page_017/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:17;eid:1;line:5	cp932	0	@3r @0r @3r @0r	　［@3rＩｄｅｎｔｉｆｙ / ＩＤ@0r（@3rアイテム鑑定・敵識別能力@0r）］		　［@3rIdentify/ID@0r(@3rItem Examination/Enemy Identification Ability@0r)］
+tutorial/page_017/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:17;eid:1;line:6	cp932	0		　　アイテムの鑑定、および敵の識別能力です。		　　Item examination and enemy identification ability.
+tutorial/page_017/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:17;eid:1;line:7	cp932	0	@3r @0r @3r @0r	　［@3rＯｐｅｎ　Ｌｏｃｋ / ＯＬ@0r（@3r宝箱の罠の調査・罠発動時の回避力@0r）］		　［@3rOpen Lock/OL@0r(@3rTrap Investigation/Trap Evasion Ability@0r)］
+tutorial/page_017/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:17;eid:1;line:8	cp932	0	@3r @0r	　　宝箱にかかっている罠の@3r絞り込みの能力@0r。		　　@3rAbility to narrow down the possible@0r traps on treasure boxes.
+tutorial/page_017/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:17;eid:1;line:9	cp932	0		　　および、その罠が発動した時に影響を回避する能力です。		　　Plus, bonus evasion if the trap is set off.
+tutorial/page_017/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:17;eid:1;line:11	cp932	0		　アイテムの鑑定・宝箱の罠の調査は、		　The Item Examination and Trap Investigation abilities are performed by the
+tutorial/page_017/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:17;eid:1;line:12	cp932	0	@3r @0r	　パーティでその@3r能力がもっとも高い団員@0rが代表して行います（重複効果なし）。		　@3rmember with the highest stat@0r (Can not stack).
+tutorial/page_018/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:18;eid:0;line:0	cp932	0		◆０５：パーティの編成		◆05：Edit Party
+tutorial/page_018/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:18;eid:0;line:2	cp932	0		パーティの編成は以下から行うことができます。		You can edit the party by the following steps.
+tutorial/page_018/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:18;eid:0;line:4	cp932	0	@3r @3r @0r @3r @0r @3r @0r	　〔@3r@3r団長室@0r→@3r登録@0r / @3r管理@0r〕		　〔@3r@3rLeaders Room@0r→@3rRegister@0r / @3rManage@0r〕
+tutorial/page_018/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:18;eid:0;line:5	cp932	0	@3r @3r @0r @3r @0r @3r @0r	　〔@3r@3r居住区@0r→@3r編成@0r / @3r蘇生・療養@0r〕		　〔@3r@3rBase@0r→@3rEdit Party@0r / @3rRevive/Recover@0r〕
+tutorial/page_018/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:18;eid:0;line:7	cp932	0	@3r @0r	　上記の画面では@3r□ボタン@0rで、パーティへの追加・待機を行えます。		　Press @3r□ button@0r on any of these menus to perform assign/standby party.
+tutorial/page_018/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:18;eid:0;line:9	cp932	0	@3r @0r	　@3r主人公はパーティから外すことはできません。@0r		　@3rYou cannot remove the main character from the party.@0r
+tutorial/page_018/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:18;eid:0;line:10	cp932	0	@3r @0r	　また、主人公が@3r死亡@0rしていると迷宮やイベントに入れない場合があります。		　Also, if the main character is @3rdead@0r, some labyrinths and events are blocked.
+tutorial/page_018/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:18;eid:0;line:12	cp932	0	@3r @0r	　クラスが@3rフリーマン@0rの団員はパーティに加えることはできません。		
+tutorial/page_019/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:19;eid:1;line:0	cp932	0		　０５－Ａ：隊列の注意点		　05-A：Important Points for Formation
+tutorial/page_019/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:19;eid:1;line:2	cp932	0	@3r @0r @3r @0r	パーティには@3r前衛@0rと@3r後衛@0rがあります。		The party has a @3rfront row@0r and @3rback row@0r.
+tutorial/page_019/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:19;eid:1;line:3	cp932	0	@3r @0r @3r @0r	隊列の@3r前３人が前衛@0r、@3r後ろ３人が後衛@0rとなります。		The @3rfirst 3 members are in the front row@0r and @3rlast 3 are in the back row@0r.
+tutorial/page_019/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:19;eid:1;line:5	cp932	0	@3r @0r	@3r後衛@0rにいる団員はスペルやアイテム、もしくはＲａｎｇｅ（射程）が		Members in the @3rback row@0r can @3ronly perform an attack@0r by using spells,
+tutorial/page_019/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:19;eid:1;line:6	cp932	0	@3r @0r @3r @0r	@3rＭｉｄｄｌｅ・Ｌｏｎｇ@0rの武器でしか@3r攻撃を行う事ができません@0r。		items, or weapons with the range of @3rMid/Long@0r.
+tutorial/page_019/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:19;eid:1;line:7	cp932	0		武器で戦う団員を後衛に置く場合は注意してください。		Be careful when placing members that fight with weapons in the back row.
+tutorial/page_019/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:19;eid:1;line:9	cp932	0	@3r @0r	また、敵の攻撃にも射程があります。@3r射程の短い敵の攻撃は、後衛に届きません@0r。		Enemy attacks also have ranges. @3rShort-ranged attacks do not hit the back row@0r.
+tutorial/page_019/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:19;eid:1;line:10	cp932	0		ただし飛び道具を持つ敵、巨大な敵は後衛に攻撃を行うことがあります。		However, enemies with firearms or giant weapons can attack the back row.
+tutorial/page_019/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:19;eid:1;line:12	cp932	0	@3r @0r @3r @0r	はじめは前衛に@3rファイター@0r・@3rナイト@0rといった武器攻撃を得意とするクラスを、		Starting off, place a @3rFighter@0r or @3rKnight@0r in the front row and place a
+tutorial/page_020/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:20;eid:1;line:0	cp932	0		　０５－Ｂ：パーティの全滅と光の玉		　05-B：Party Annihilation and Light Orbs
+tutorial/page_020/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:20;eid:1;line:2	cp932	0	@3r @0r	迷宮でパーティ全員が@3r死亡@0rすると、ゲームオーバーとなりタイトルへ戻ります。		If all of your party members @3rdie@0r in a labyrinth, it will be game over and you
+tutorial/page_020/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:20;eid:1;line:4	cp932	0	@3r @0r @3r @0r	ただし難度が@3rビギナー@0rか@3rイージー@0rの時は、戦闘で全滅した時に限って		If your party is wiped out while playing on @3rBeginner@0r or @3rEasy@0r, 
+tutorial/page_020/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:20;eid:1;line:5	cp932	0	@3r @0r	ゲームオーバーの前に@3r光の玉@0rを使用するかどうかを選択できます。		you will have the option to use a @3rLight Orb@0r before you get a game over.
+tutorial/page_020/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:20;eid:1;line:6	cp932	0		使用すると以下の効果を得られた後、戦闘を再開できます。		The orb will let you resume your battle with the following effects
+tutorial/page_020/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:20;eid:1;line:7	cp932	0	@3r @0r	　・@3r瀕死@0rを含む状態異常、ＨＰ、ＭＰ、士気が全回復		　・HP, MP, Morale, and status effects including @3rNear Death@0r will be recovered.
+tutorial/page_020/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:20;eid:1;line:8	cp932	0	@3r @0r	　・その戦闘で@3r消滅@0rした団員のみ生命点１点で復活		　・Members who @3rvanished@0r in that battle will be revived with 1 Life Point.
+tutorial/page_020/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:20;eid:1;line:10	cp932	0	@3r @0r @3r @0r	光の玉を使える回数は１度の迷宮探索でビギナーが@3r３@0r回、イージーが@3r１@0r回です。		You get @3r3@0r Light Orb uses per labyrinth expedition on Beginner, and @3r1@0r on Easy.
+tutorial/page_020/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:20;eid:1;line:11	cp932	0		迷宮を出て街へ戻ると使用可能な回数は回復します。		That number will reset if you leave the labyrinth and return to town.
+tutorial/page_021/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:21;eid:0;line:0	cp932	0		◆０６：生命点と団員の消滅		◆06：Life Points and Vanishing
+tutorial/page_021/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:21;eid:0;line:2	cp932	0	@3r @0r	団員はそれぞれ@3r生命点@0r（Ｌ．Ｐｏｉｎｔ）を持っています。		Each member has @3rLife Points@0r (L. Point).
+tutorial/page_021/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:21;eid:0;line:4	cp932	0	@3r @0r @3r @0r	生命点は@3r死亡@0rすると１減少し、ゼロになるとその団員は@3r消滅@0rします。		Every time a member @3rdies@0r it will reduce by 1, and when it hits zero,
+tutorial/page_021/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:21;eid:0;line:5	cp932	0	@3r @0r	消滅した団員は、いかなる手段を用いても@3r二度と復活しません@0r。		the member will @3rvanish@0r. Vanished members @3rcannot revive@0r.
+tutorial/page_021/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:21;eid:0;line:6	cp932	0		高齢の団員は生命点が低いので、特に注意が必要です。		Higher-aged members have a lower starting Life Point value, so be cautious.
+tutorial/page_021/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:21;eid:0;line:7	cp932	0		消滅を避けるために、普段から次のことを心がけてください。		To avoid vanishing, keep the following in mind
+tutorial/page_021/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:21;eid:0;line:9	cp932	0	@3r @0r	　・@3r早めの療養@0r		　・@3rRecover fast@0r
+tutorial/page_021/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:21;eid:0;line:10	cp932	0	@3r @0r	　　　@3r療養@0rも生命点が低い程、料金・時間が多く必要になります。		　　　The lower the Life Points, the more expensive the @3rRecovery@0r process.
+tutorial/page_021/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:21;eid:0;line:11	cp932	0		　　　控えの団員を作っておくと戦力のローテーションがしやすくなります。		　　　If you prepare sub members, it will be easier to rotate strategically.
+tutorial/page_022/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:22;eid:0;line:0	cp932	0		◆０７：状態異常		◆07：Status Effects
+tutorial/page_022/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:22;eid:0;line:2	cp932	0	@3r @0r	団員は@3r状態異常@0rになることがあります。		Your party members may be afflicted with @3rstatus effects@0r.
+tutorial/page_022/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:22;eid:0;line:3	cp932	0		状態異常のまま放っておくと戦闘で不利となります。		Leaving these status effects unhealed can hurt you in battle.
+tutorial/page_022/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:22;eid:0;line:4	cp932	0		ほとんどの状態異常はスペルやアイテムを使って回復できるので、		Most status effects can be removed with items or spells, so be
+tutorial/page_022/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:22;eid:0;line:5	cp932	0		迷宮へ入る前にはしっかりと準備を整えておきましょう。		sure to prepare accordingly before heading into a labyrinth.
+tutorial/page_022/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:22;eid:0;line:7	cp932	0		戦闘中における団員の状態異常のほとんどは		You can defend against most in-battle status effects with
+tutorial/page_022/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:22;eid:0;line:8	cp932	0	@3r @0r	神気スキル@3r精霊の壁@0rを事前に使っておくことで防げます。		the Divinity @3rSoul Wall@0r.
+tutorial/page_022/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:22;eid:0;line:10	cp932	0	@3r @0r	魅了は神気スキル@3r剣の絆@0rを事前に使っておくことで防げます。		Use the Divinity @3rSword Bond@0r ahead of time to defend against
+tutorial/page_023/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:23;eid:1;line:0	cp932	0		　０７－Ａ：混乱・沈黙・睡眠		　07-A：Confusion / Silence / Sleep
+tutorial/page_023/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:23;eid:1;line:2	cp932	0	@3r @0r	@3r混乱@0r（赤いうずまき）		@3rConfusion@0r (Red pinwheel)
+tutorial/page_023/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:23;eid:1;line:3	cp932	0		　敵味方問わず無差別に攻撃します。		　Attacks allies and enemies indiscriminately
+tutorial/page_023/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:23;eid:1;line:4	cp932	0		　戦闘終了時、もしくはターンの経過によって回復します。		　Cured at the end of the battle, or when enough turns have passed.
+tutorial/page_023/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:23;eid:1;line:6	cp932	0	@3r @0r	@3r沈黙@0r（緑のモヤ）		@3rSilence@0r (Green haze)
+tutorial/page_023/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:23;eid:1;line:7	cp932	0		　スペルが使用不能になります。		　Cannot use spells.
+tutorial/page_023/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:23;eid:1;line:8	cp932	0		　戦闘終了時に回復します。		　Cured at the end of the battle.
+tutorial/page_023/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:23;eid:1;line:10	cp932	0	@3r @0r	@3r睡眠@0r（青いモヤ）		@3rSleep@0r (Blue haze)
+tutorial/page_023/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:23;eid:1;line:11	cp932	0		　行動不能となり、その間は回避と防御が減少します。		　Cannot move. Evasion and defense are lowered while affected.
+tutorial/page_023/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:23;eid:1;line:12	cp932	0		　戦闘終了時、もしくはターンの経過によって回復します。		　Cured at the end of the battle, or when enough turns have passed.
+tutorial/page_024/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:24;eid:1;line:0	cp932	0		　０７－Ｂ：毒・麻痺・気絶		　07-B：Poison / Paralyze / Knockout
+tutorial/page_024/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:24;eid:1;line:2	cp932	0	@3r @0r	@3r毒@0r（ＨＰバーの色が紫）		@3rPoison@0r (Purple HP bar)
+tutorial/page_024/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:24;eid:1;line:3	cp932	0		　戦闘中と探索中にＨＰが減少します。		　HP drops during battle and while exploring.
+tutorial/page_024/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:24;eid:1;line:4	cp932	0		　街へ戻るか、スペルやアイテムで回復します。		　Heal by returning to town, or with spells or items.
+tutorial/page_024/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:24;eid:1;line:6	cp932	0	@3r @0r	@3r気絶@0r（黄色い輪っか）		@3rKnockout@0r (Yellow ring)
+tutorial/page_024/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:24;eid:1;line:7	cp932	0		　１ターンの間行動不能となり、回避が減少します。		　Unable to move and reduced evasion for 1 turn.
+tutorial/page_024/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:24;eid:1;line:8	cp932	0		　ターンの経過によって回復します。		　Cured after 1 turn.
+tutorial/page_024/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:24;eid:1;line:10	cp932	0	@3r @0r	@3r麻痺@0r（青い電流）		@3rParalyze@0r (Blue electricity)
+tutorial/page_024/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:24;eid:1;line:11	cp932	0		　スキルを使用するとＨＰが減少します。		　Using skills will lower HP.
+tutorial/page_024/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:24;eid:1;line:12	cp932	0		　ＨＰが足りない場合はスキルの発動に失敗します。		　If HP is insufficient, skill use will fail.
+tutorial/page_025/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:25;eid:1;line:0	cp932	0		　０７－Ｃ：死亡・魅了		　07-C：Death / Charm
+tutorial/page_025/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:25;eid:1;line:2	cp932	0	@3r @0r	@3r死亡@0r（団員がグレーアウト　※シルエット時除く）		@3rDeath@0r (Member grayed out)
+tutorial/page_025/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:25;eid:1;line:3	cp932	0		　ＨＰが０の状態で行動不能となります。		　Character's HP falls to 0, and they cannot move.
+tutorial/page_025/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:25;eid:1;line:4	cp932	0	@3r @0r	　アイテムや居住区の@3r蘇生@0rで回復できます。		　Can be @3rrevived@0r at the Base, or with items…
+tutorial/page_025/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:25;eid:1;line:5	cp932	0	@3r @0r	　ただし死亡時に@3r消滅@0rした場合は除きます。		　… unless the character @3rvanishes@0r upon dying.
+tutorial/page_025/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:25;eid:1;line:7	cp932	0	@3r @0r	@3r魅了@0r（瞳のあるハートマーク）		@3rCharm@0r (Heart eyes)
+tutorial/page_025/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:25;eid:1;line:8	cp932	0		　味方を攻撃します。		　Attacks allies.
+tutorial/page_025/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:25;eid:1;line:9	cp932	0		　戦闘終了時、または一部のスペルやアイテムで回復します。		　Can be healed with certain spells and items, or will be
+tutorial/page_026/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:26;eid:0;line:0	cp932	0		◆０８：目的の確認（クエスト）		◆08：Check Objective (Quest)
+tutorial/page_026/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:26;eid:0;line:2	cp932	0	@3r @0r	いま何をすべきかは、@3rクエスト@0rという形で記録されてます。		Your objectives will be recorded as @3rquests@0r.
+tutorial/page_026/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:26;eid:0;line:3	cp932	0	@3r @0r	@3rクエスト@0rはストーリーの進行に従って自動的に受領していきます。		You will receive @3rquests@0r by progressing the story.
+tutorial/page_026/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:26;eid:0;line:5	cp932	0		現在受領しているクエストの概要、今までにこなしたクエストを確認したい時は、		When you want to check the summary of the current quest or past quests,
+tutorial/page_026/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:26;eid:0;line:6	cp932	0	@3r @0r @3r @0r	@3rパーティメニュー@0r内の@3rクエスト@0rを選択してください。		select @3rQuest@0r in the @3rParty Menu@0r.
+tutorial/page_026/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:26;eid:0;line:8	cp932	0	@3r @0r	〔@3rクエスト@0r〕		〔@3rQuest@0r〕
+tutorial/page_026/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:26;eid:0;line:9	cp932	0	@3r @0r @3r @0r @3r @0r @3r @0r	　・@3r△ボタン@0rで@3rパーティメニュー@0rを表示し、@3rＩｎｆｏ@0rから@3rクエスト@0rを選択		　・Display the @3rParty Menu@0r with the @3r△ button@0r, select @3rQuest@0r from
+tutorial/page_026/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:26;eid:0;line:10	cp932	0	@3r @0r	　　各クエスト名で@3r○ボタン@0rを押すと、ログ（途中経過のメモ）が表示されます。		　　the @3rInfo@0r and select a quest to display the relevant log.
+tutorial/page_027/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:27;eid:0;line:0	cp932	0		◆０９：異邦人ギルドの施設		◆09：Stranger Guild Facility
+tutorial/page_027/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:27;eid:0;line:2	cp932	0	@3r @0r @3r @0r	異邦人ギルドにはトップにあたる@3r回廊@0rと、そこから行ける３つの@3r施設@0rがあります。		The Strangers Guild hall is divided into 3 @3rFacilities@0r.
+tutorial/page_027/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:27;eid:0;line:3	cp932	0		各施設の概要は以下のようなものです。		The following are those facilities and their function
+tutorial/page_027/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:27;eid:0;line:5	cp932	0	@3r @0r	〔@3r異邦人ギルド　回廊@0r〕		〔@3rStrangers Guild Corridor@0r〕
+tutorial/page_027/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:27;eid:0;line:6	cp932	0		　　異邦人ギルドのトップ画面です。		　　The entry to the Strangers Guild
+tutorial/page_027/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:27;eid:0;line:7	cp932	0	@3r @0r @3r @0r	　　@3rシステム@0rから@3rセーブ・ロード@0rを行うことができます。		　　You can @3rSave/Load@0r from @3rSystem@0r here
+tutorial/page_027/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:27;eid:0;line:8	cp932	0	@3r @0r	〔@3r居住区@0r〕		〔@3rBase@0r〕
+tutorial/page_027/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:27;eid:0;line:9	cp932	0		　　パーティの編成・療養や蘇生の実行		　　Perform Party Edit/Recover and Revive
+tutorial/page_027/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:27;eid:0;line:10	cp932	0	@3r @0r	〔@3r団長室@0r〕		〔@3rLeaders Room@0r〕
+tutorial/page_027/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:27;eid:0;line:11	cp932	0		　　団員の登録・純血晶を渡す		　　Register Members/Give Blood Crystals
+tutorial/page_028/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:28;eid:1;line:0	cp932	0		　０９－Ａ：居住区－Ⅰ　蘇生・療養		　09-A：Base - I Revive/Recover
+tutorial/page_028/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:28;eid:1;line:2	cp932	0	@3r @0r @3r @0r @3r @0r @3r @0r @3r @0r	@3r居住区@0rでは@3r死亡@0rした団員の@3r蘇生@0r、@3r療養@0rによる@3r生命点の回復@0rを行えます。		You can perform @3rRevive@0r and @3rRecover@0r and @3rheal Life Points@0r at the @3rBase@0r.
+tutorial/page_028/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:28;eid:1;line:3	cp932	0	@3r @0r @3r @0r @3r @0r @3r @0r	@3r蘇生@0r・@3r療養@0rにはそれぞれ@3r通常@0rと@3r即時@0rの別があります。		Both @3rRevive@0r and @3rRecover@0r have two options, @3rNormal@0r and @3rInstant@0r.
+tutorial/page_028/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:28;eid:1;line:5	cp932	0	@3r @0r	〔通常蘇生・療養〕　@3r※無料、ただし入院の必要がある@0r		〔Normal Revive/Recovery〕　@3r※Free, except you have to be hospitalized@0r
+tutorial/page_028/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:28;eid:1;line:6	cp932	0		　対象の団員はパーティから離脱し、入院することになります。		　The selected member will be out of the party and hospitalized.
+tutorial/page_028/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:28;eid:1;line:7	cp932	0	@3r @0r	　回復までには時間がかかり、時間は@3r戦闘に勝利するごとに経過@0rしていきます。		　It will take time to heal. Time will pass by @3rdefeating enemies@0r.
+tutorial/page_028/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:28;eid:1;line:8	cp932	0	@3r @0r @3r @0r	　@3r敵が強い@0r迷宮ほど、１回の戦闘で@3r長い時間が経過@0rします。		　The @3rharder@0r the enemies, the faster the @3rtime will pass@0r.
+tutorial/page_028/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:28;eid:1;line:10	cp932	0	@3r @0r	〔即時蘇生・療養〕　@3r※その場で回復する、ただし高額の治療費@0r		〔Instant Revive/Recovery〕　@3r※Heal immediately, but expensive@0r
+tutorial/page_028/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:28;eid:1;line:11	cp932	0		　即時の場合は、その場で回復します。入院の必要はありません。		　The member will recover instantly. There is no need to be hospitalized.
+tutorial/page_028/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:28;eid:1;line:12	cp932	0		　ただし高額の治療費がかかります。		　However, the price to recover will be expensive.
+tutorial/page_029/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:29;eid:1;line:0	cp932	0		　０９－Ｂ：居住区－Ⅱ　主人公の蘇生		　09-B：Base - II Revive Main Character
+tutorial/page_029/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:29;eid:1;line:2	cp932	0	@3r @0r	主人公が死亡していると、@3r迷宮に入れない@0r、特定のイベントが進行しない等、		When the main character is dead, you cannot @3renter labyrinths@0r
+tutorial/page_029/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:29;eid:1;line:3	cp932	0		色々と不都合な事があります。		and certain events won't progress.
+tutorial/page_029/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:29;eid:1;line:4	cp932	0		主人公の蘇生も、他の団員同様、居住区の蘇生・療養より行ってください。		Like the other members, you can revive the main character at the Base.
+tutorial/page_029/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:29;eid:1;line:5	cp932	0		ただし、以下のように特殊な蘇生となります。		However, the process is slightly different.
+tutorial/page_029/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:29;eid:1;line:7	cp932	0	@3r @0r	〔主人公の蘇生〕　@3r※その場で回復する、ただし治療費が必要@0r		〔Revive Main Character〕　@3r※Heal immediately, but requires money@0r
+tutorial/page_029/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:29;eid:1;line:8	cp932	0		　主人公はその場で回復します。入院の必要はありません。		　The main character will heal on the spot. There is no need to be hospitalized.
+tutorial/page_029/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:29;eid:1;line:9	cp932	0	@3r @0r	　強制的に治療費を徴収されますが、@3r金額が不足@0rしていても蘇生が行えます。		　You will be automatically charged, but you can still Revive even if
+tutorial/page_029/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:29;eid:1;line:10	cp932	0		　一文無しにする程度で勘弁してくれるグルルバ夫人に感謝しましょう。		　you @3rdon't have money@0r. Thank Mrs. Gururuba for that.
+tutorial/page_029/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:29;eid:1;line:12	cp932	0	@3r @0r	〔主人公の療養〕　@3r※主人公は療養できません@0r		〔Recover Main Character〕　@3r※The main character cannot recover@0r
+tutorial/page_030/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:30;eid:1;line:0	cp932	0		　０９－Ｃ：団長室		　09-C：Leaders Room
+tutorial/page_030/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:30;eid:1;line:2	cp932	0	@3r @0r @3r @0r @3r @0r	@3r団長室@0rでは団員の@3r登録@0rや@3r抹消@0r、情報の編集を行うことができます。		You can @3rRegister@0r, @3rDelete@0r members, and edit information.
+tutorial/page_030/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:30;eid:1;line:3	cp932	0	@3r @0r @3r @0r @3r @0r	また、@3rリウ@0rに@3r純血晶@0rを渡し、@3r神気スキル@0rを習得することもできます。		Also, by giving @3rRiu@0r the @3rBlood Crystals@0r, you can learn @3rDivinities@0r.
+tutorial/page_031/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:31;eid:1;line:0	cp932	0		　０９－Ｄ：商店－Ⅰ　アイテム売買と倉庫		　09-D：Shop
+tutorial/page_031/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:31;eid:1;line:2	cp932	0	@3r @0r	@3r商店@0rではアイテムの売買や倉庫の利用が行えます。		You can buy and sell items at the @3rShop@0r and also access storage.
+tutorial/page_031/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:31;eid:1;line:4	cp932	0	@3r @0r	アイテムは@3r在庫@0rが尽きると売れ切れとなり、それ以上は購入できません。		If an item goes out of @3rstock@0r, you won't be able to buy any more.
+tutorial/page_031/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:31;eid:1;line:5	cp932	0		貴重なアイテムは在庫が少ないので注意しましょう。		Be careful stocks of valuable items are lower.
+tutorial/page_031/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:31;eid:1;line:7	cp932	0	@3r @0r	団員の売却したアイテムは@3r商店の在庫に追加@0rされます。		When you sell off your members' items, @3rthey are added to shop stock@0r,
+tutorial/page_031/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:31;eid:1;line:8	cp932	0		そのため、一度売却したアイテムを買い戻すこともできます。		so you can buy them back.
+tutorial/page_031/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:31;eid:1;line:10	cp932	0		パーティが道具袋に入れて持ち歩けるアイテムの数は限られています。		Your party can only carry a limited number of items around with them.
+tutorial/page_031/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:31;eid:1;line:11	cp932	0		アイテムの所持数が最大の時は、新たに入手したアイテムもしくは		If you've reached the item limit, you may have to discard new items
+tutorial/page_031/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:31;eid:1;line:12	cp932	0		現在持っているアイテムを諦める必要があります。		you acquire, or drop some of what you're carrying.
+tutorial/page_032/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:32;eid:1;line:0	cp932	0		　０９－Ｅ：商店－Ⅱ　装備品の強化		◆10：What is a Labyrinth (Dungeon)?
+tutorial/page_032/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:32;eid:1;line:2	cp932	0	@3r @0r	手に入れた装備品は@3r強化@0rして性能を上げることができます。		@3rLabyrinth@0r (@3rDungeon@0r) is the Stranger word for a @3rdangerous location where@0r
+tutorial/page_032/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:32;eid:1;line:4	cp932	0	@3r @0r	装備品の強化の程度は@3r強化値@0rで表されます。		
+tutorial/page_032/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:32;eid:1;line:5	cp932	0	@3r @0r @3r @0r	@3rロングソード＋５@0rの「@3r＋５@0r」の部分が強化値で、値が大きいほど高性能です。		In a labyrinth, there are @3rstairs@0r to go to different floors, @3rmagical stones@0r
+tutorial/page_032/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:32;eid:1;line:6	cp932	0		商店で強化を行ってもらうことでこの値を上げることができます。		to enter and exit, useful items, and dangerous @3rtraps@0r.
+tutorial/page_032/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:32;eid:1;line:7	cp932	0		また迷宮では最初から強化値の付いた装備品を手に入れることもあります。		
+tutorial/page_032/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:32;eid:1;line:9	cp932	0		商店で強化を行うにはお金（Ｃ）が必要です。		investigation (although they sometimes lead to an Ambush).
+tutorial/page_032/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:32;eid:1;line:10	cp932	0	@3r @0r @3r @0r	強化の金額は@3r装備品のアイテムランク@0rと@3r現在の強化値@0rで決まります。		
+tutorial/page_032/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:32;eid:1;line:11	cp932	0		ランクや強化値の高い装備品ほど強化の費用がかかります。		When investigating, prepare equipment and items carefully. If you feel that
+tutorial/page_033/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:33;eid:0;line:0	cp932	0		◆１０：迷宮（ダンジョン）とは？		　10-A：What if I'm lost?
+tutorial/page_033/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:33;eid:0;line:2	cp932	0	@3r @0r @3r @0r @3r @0r	@3r迷宮@0r（@3rダンジョン@0r）とは、異邦人たちの用語で、@3r魔物の徘徊する危険な場所@0rを		@3r3D dungeon@0r crawling may feel strange until you get used to it.
+tutorial/page_033/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:33;eid:0;line:3	cp932	0		意味する言葉です。廃墟・遺跡・自然の地形など、様々な場所が存在します。		
+tutorial/page_033/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:33;eid:0;line:5	cp932	0	@3r @0r @3r @0r	迷宮には他の階へ移動出来る@3r階段@0rや、進入の目印や帰還にも利用できる@3r魔石@0r、		that and get familiar with the game.
+tutorial/page_033/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:33;eid:0;line:6	cp932	0	@3r @0r	便利なアイテム、危険な@3rトラップ@0rなどが存在します。		
+tutorial/page_033/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:33;eid:0;line:8	cp932	0	@3r @0r	また、迷宮内にある@3rイベント@0rでは、探索を進める上で役に立つ情報を		When investigating, make sure you know your current location.
+tutorial/page_033/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:33;eid:0;line:9	cp932	0		入手することもあるでしょう（反対に襲われる事もあるでしょうが……）。		
+tutorial/page_033/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:33;eid:0;line:11	cp932	0		探索する時は、入念に装備品やアイテムを準備し、身の危険を感じたら		
+tutorial/page_033/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:33;eid:0;line:12	cp932	0		すぐに脱出するようにしましょう。		
+tutorial/page_034/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:34;eid:1;line:0	cp932	0		　１０－Ａ：迷ってしまったら？		　10-B：How to open a closed door?
+tutorial/page_034/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:34;eid:1;line:2	cp932	0	@3r @0r	@3r３Ｄダンジョン@0rは、慣れるまでは迷ってしまうものです。		There are some doors that are locked inside of the labyrinth.
+tutorial/page_034/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:34;eid:1;line:4	cp932	0	@3r @0r	迷宮内では画面の右上に@3rミニマップ@0rが表示されますので、それを頼りにしながら		　@3rRestricted Doors@0r
+tutorial/page_034/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:34;eid:1;line:5	cp932	0		徐々に慣れて行くとよいでしょう		　　A door that is locked by some mechanism.
+tutorial/page_034/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:34;eid:1;line:7	cp932	0	@3r @0r @3r @0r	また、迷宮内では@3r□ボタン@0rで@3rマップ画面@0rを開くことができます。		　　Many times, the mechanism that opens the door is nearby.
+tutorial/page_034/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:34;eid:1;line:8	cp932	0		迷宮の探索を行う時は、現在位置を確認しながら移動するといいでしょう。		　　On the map, @3rlocked restricted doors appear in red@0r and
+tutorial/page_034/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:34;eid:1;line:10	cp932	0	@3r @0r @3r @0r @3r @0r	マップ画面は、@3rパーティメニュー@0r（@3r△ボタン@0r）の@3rＭａｐ@0rからも確認できます。		　@3rDoors Requiring Items@0r
+tutorial/page_035/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:35;eid:1;line:0	cp932	0		　１０－Ｂ：閉じた扉を開けるには？		　10-C：Ailment Zone
+tutorial/page_035/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:35;eid:1;line:2	cp932	0		迷宮内に設置された扉の中には、鍵の掛けられているものがあります。		In the labyrinths, some places cause conditions.
+tutorial/page_035/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:35;eid:1;line:4	cp932	0	@3r @0r	　@3r制御扉@0r		　@3rPoison Zone@0r
+tutorial/page_035/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:35;eid:1;line:5	cp932	0		　　何らかの仕掛けによって閉じられている扉です。		　　Permanently poisoned.
+tutorial/page_035/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:35;eid:1;line:6	cp932	0	@3r @0r @3r @0r	　　@3r仕掛けの操作@0r・@3r何らかの条件を満たす@0rと、対応する扉が開きます。		　　Damage can be prevented by @3requipment that nullifies poison@0r.
+tutorial/page_035/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:35;eid:1;line:7	cp932	0		　　扉の裏側やその近くに、開けるための仕掛けがある事が多いでしょう。		
+tutorial/page_035/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:35;eid:1;line:8	cp932	0	@3r @0r @3r @0r	　　マップ上では、@3r閉じた制御扉は赤@0r、@3r開いた制御扉は青@0rで表示されます。		　@3rParalyze Zone@0r
+tutorial/page_035/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:35;eid:1;line:10	cp932	0	@3r @0r	　@3rアイテムの必要な扉@0r		　　If you don't have enough HP, skill use will fail.
+tutorial/page_035/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:35;eid:1;line:11	cp932	0		　　特定のアイテムを持っていると開くことのできる扉です。		
+tutorial/page_036/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:36;eid:1;line:0	cp932	0		　１０－Ｃ：状態異常ゾーン		　10-D：Magic Stones and Butterfly Nests
+tutorial/page_036/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:36;eid:1;line:2	cp932	0		迷宮内では、周囲の環境によって様々な状態に陥ることがあります。		You may encounter @3rMagic Stones@0r and @3rButterfly Nests@0r in labyrinths.
+tutorial/page_036/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:36;eid:1;line:4	cp932	0	@3r @0r	　@3r毒ゾーン@0r		　@3rMagic Stone@0r
+tutorial/page_036/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:36;eid:1;line:5	cp932	0		　　常に毒状態となります。		　　By activating it, you can directly access the location of the stone
+tutorial/page_036/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:36;eid:1;line:6	cp932	0	@3r @0r	　　@3r毒のダメージを無効にする装備@0rを身につけていれば、ダメージはありません。		　　from outside and vice versa.
+tutorial/page_036/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:36;eid:1;line:8	cp932	0	@3r @0r	　@3r麻痺ゾーン@0r		　@3rButterfly Nest@0r
+tutorial/page_036/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:36;eid:1;line:9	cp932	0		　　スキルを使用するとＨＰが減少します。		　　You can escape outside the labyrinth if you touch the nest.
+tutorial/page_036/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:36;eid:1;line:10	cp932	0		　　ＨＰの足りない場合はスキルの使用に失敗します。		　　Also, if you select @3rKill the Butterflies@0r, then you will fight it.
+tutorial/page_036/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:36;eid:1;line:12	cp932	0	@3r @0r	　@3r水中@0r		
+tutorial/page_037/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:37;eid:1;line:0	cp932	0		　１０－Ｄ：魔石と蝶の巣		　10-E：Enemy Ambush
+tutorial/page_037/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:37;eid:1;line:2	cp932	0	@3r @0r @3r @0r	迷宮内では、@3r魔石@0rや@3r蝶の巣@0rと呼ばれるものを発見する事もあります。		When investigating a labyrinth, you may sense the presence of enemies.
+tutorial/page_037/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:37;eid:1;line:4	cp932	0	@3r @0r	　@3r魔石@0r		
+tutorial/page_037/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:37;eid:1;line:5	cp932	0		　　触れて起動させると、迷宮外から魔石の場所へと直接進入が可能となります。		If you @3rraise your voice@0r, a battle will begin. Sometimes you can avoid the battle.
+tutorial/page_037/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:37;eid:1;line:6	cp932	0		　　また反対に、魔石から外へ出る事も可能になります。		Enemies who ambush you will be of @3ra higher level@0r than others in the area.
+tutorial/page_037/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:37;eid:1;line:8	cp932	0	@3r @0r	　@3r蝶の巣@0r		
+tutorial/page_037/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:37;eid:1;line:9	cp932	0		　　蝶に触れると、外へ脱出する事ができます。		You can avoid battle by @3rdropping valuables@0r. Encounter probability will change
+tutorial/page_037/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:37;eid:1;line:10	cp932	0	@3r @0r	　　また、@3r蝶を殺す@0rを選択すると、戦闘となります。		depending on the number and rank of the items you offer your enemies. You can
+tutorial/page_037/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:37;eid:1;line:11	cp932	0		　　蝶はなかなかの強敵ですが、貴重なアイテムと多くの経験値を得られます。		use almost any items for this purpose, with just a few exceptions.
+tutorial/page_038/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:38;eid:1;line:0	cp932	0		　１０－Ｅ：敵の待ち伏せ		◆11：Investigation and Disarming Traps
+tutorial/page_038/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:38;eid:1;line:2	cp932	0		迷宮内を探索していると、敵の気配を感じることがあります。		In labyrinths, use the @3r× button@0r to @3rInvestigate@0r the space ahead of you, 
+tutorial/page_038/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:38;eid:1;line:3	cp932	0	@3r @0r	そこは@3r敵が待ち伏せしている@0r場所です。		or your current location. You may discover a secret, or trigger an event.
+tutorial/page_038/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:38;eid:1;line:5	cp932	0	@3r @0r	@3r大声を上げる@0rと戦闘になります。たまに戦闘を回避できることもあります。		　@3rHidden Doors@0r
+tutorial/page_038/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:38;eid:1;line:6	cp932	0	@3r @0r	ここで出現する敵は、周辺の敵よりも@3rレベルの高い@0rものです。		　　There are magically cloaked @3rhidden doors@0r in labyrinths.
+tutorial/page_038/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:38;eid:1;line:7	cp932	0	@3r @0r	また戦闘時は敵から@3r奇襲@0rを受けてしまいますので、注意しましょう。		　　Investigate suspicious locations, or if someone @3rnotices something@0r.
+tutorial/page_038/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:38;eid:1;line:9	cp932	0	@3r @0r	@3r金品を置く@0rことで戦闘を回避することができます。		　　Most manmade traps can be removed if you investigate the area.
+tutorial/page_038/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:38;eid:1;line:10	cp932	0		敵に献上するアイテムの数やランクによって、戦闘の発生率が変わります。		　@3rHiding Points@0r
+tutorial/page_038/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:38;eid:1;line:11	cp932	0		ごく一部を除き、どのようなアイテムでも献上することができます。		　　Investigation will reveal if the space ahead of you is a hiding point.
+tutorial/page_039/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:39;eid:0;line:0	cp932	0		◆１１：調査と罠の解除		◆12：Ambush (Hiding)
+tutorial/page_039/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:39;eid:0;line:2	cp932	0	@3r @0r @3r @0r	迷宮内で@3r○ボタン@0rを押すと前方もしくは今いる場所を@3r調査@0rできます。		An @3rAmbush@0r is when you hide and wait to hunt down an enemy transporter.
+tutorial/page_039/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:39;eid:0;line:3	cp932	0		調査をすると隠されたものを発見したり、何かが起きることがあります。		To be successful, you have to perform Hide at a @3rHiding Point@0r.
+tutorial/page_039/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:39;eid:0;line:5	cp932	0	@3r @0r	　@3r隠し扉の発見@0r		
+tutorial/page_039/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:39;eid:0;line:6	cp932	0	@3r @0r	　　迷宮内には、魔力によって隠された@3r隠し扉@0rがあります。		You can attempt an Ambush by selecting @3rHiding@0r in the @3rParty Menu@0r or 
+tutorial/page_039/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:39;eid:0;line:7	cp932	0		　　怪しい場所や誰かが「何かに気づいた」時は調査しましょう。		@3r○ button@0r. Hiding costs @3rMorale@0r.
+tutorial/page_039/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:39;eid:0;line:8	cp932	0	@3r @0r	　@3r罠の解除@0r		
+tutorial/page_039/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:39;eid:0;line:9	cp932	0		　　人工的な罠の大半は、目の前で調査すれば取り除くことが可能です。		When an enemy appears, check the treasure and the enemy strength, and you
+tutorial/page_039/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:39;eid:0;line:10	cp932	0	@3r @0r	　@3r待ち伏せポイントの発見@0r		can decide to fight it or not. By @3rPassing@0r, you can wait for the next transporter.
+tutorial/page_039/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:39;eid:0;line:11	cp932	0		　　調査を行うと、そこが待ち伏せポイントかどうかを確認することができます。		But, the more you pass, @3rthe more likely you will be ambushed@0r.
+tutorial/page_039/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:39;eid:0;line:12	cp932	0	@3r @0r	　@3r隠されたアイテムの発見@0r		
+tutorial/page_040/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:40;eid:0;line:0	cp932	0		◆１２：待ち伏せ（Ｈｉｄｉｎｇ）		　12-A：If you Ambush at the same spot too many times...
+tutorial/page_040/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:40;eid:0;line:2	cp932	0	@3r @0r	@3r待ち伏せ@0rとは、姿を隠して敵を待ち、輸送隊を狙い打ちにする行動です。		You can Hide many times at the Hiding Point.
+tutorial/page_040/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:40;eid:0;line:3	cp932	0	@3r @0r	成功させるためには、各迷宮の@3r待ち伏せポイント@0rで実行しなければなりません。		But, be careful of the following.
+tutorial/page_040/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:40;eid:0;line:4	cp932	0		待ち伏せポイントの場所は迷宮ごとに法則性があります。		
+tutorial/page_040/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:40;eid:0;line:6	cp932	0	@3r @0r @3r @0r @3r @0r	@3rパーティメニュー@0rの@3rＨｉｄｉｎｇ@0r、もしくは@3r×ボタン@0rで		　　Hiding at the same location increases the Morale cost.
+tutorial/page_040/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:40;eid:0;line:7	cp932	0	@3r @0r	待ち伏せを実行します。この時、姿を隠すために一定量の@3r士気@0rを消費します。		　　If it gets too high, go to a different location.
+tutorial/page_040/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:40;eid:0;line:9	cp932	0		敵が出現したら、宝箱と敵の強さを確認して、戦うかどうかを選択しましょう。		　　
+tutorial/page_040/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:40;eid:0;line:10	cp932	0	@3r @0r	@3rやり過ごす@0rを選択して、次の輸送隊を待つこともできます。		　@3rEnemies gradually get stronger@0r
+tutorial/page_040/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:40;eid:0;line:11	cp932	0	@3r @0r	しかし、やり過ごす度に@3r敵から奇襲を受ける確率@0rが上昇していきます。		　　The level of the enemy that appears will increase.
+tutorial/page_041/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:41;eid:1;line:0	cp932	0		　１２－Ａ：同じ場所で待ち伏せを繰り返すと……		　12-B：Leader and the battle
+tutorial/page_041/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:41;eid:1;line:2	cp932	0		同じ待ち伏せポイントで、何度も繰り返して待ち伏せを実行することもできます。		Each transporter that appears in an ambush will have a @3rleader@0r.
+tutorial/page_041/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:41;eid:1;line:3	cp932	0		しかし、その場合次の点に注意してください。		
+tutorial/page_041/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:41;eid:1;line:5	cp932	0	@3r @0r	　@3r必要な士気が増加する@0r		the treasure, you must @3rdefeat the leader before they flee@0r.
+tutorial/page_041/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:41;eid:1;line:6	cp932	0		　　同じポイントで待ち伏せを繰り返すと、必要な士気の量が増加していきます。		
+tutorial/page_041/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:41;eid:1;line:7	cp932	0		　　高くなりすぎたら、他のポイントへ移動しましょう。		The leader will have a @3rcrown@0r symbol when targeted.
+tutorial/page_041/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:41;eid:1;line:8	cp932	0		　　あるいは一度迷宮の外へ出れば、必要なポイントはリセットされます。		Also, there may be multiple leaders in the same row.
+tutorial/page_041/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:41;eid:1;line:10	cp932	0	@3r @0r	　@3r敵が段々強くなる@0r		
+tutorial/page_041/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:41;eid:1;line:11	cp932	0		　　出現する敵のレベルも少しずつ上昇します。		
+tutorial/page_042/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:42;eid:1;line:0	cp932	0		　１２－Ｂ：リーダーと宝箱争奪戦		　12-C：Treasure Box Traps
+tutorial/page_042/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:42;eid:1;line:2	cp932	0	@3r @0r	待ち伏せで現れる輸送隊には、必ず@3rリーダー@0rが存在します。		Most treasure boxes have a @3rtrap@0r. It's rare to see one without a trap.
+tutorial/page_042/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:42;eid:1;line:4	cp932	0	@3r @0r	リーダーは一定ターンで@3r宝箱と共に逃走する@0rため、		act for the party and investigate the trap.
+tutorial/page_042/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:42;eid:1;line:5	cp932	0	@3r @0r	宝箱を入手するには@3r逃走前にリーダーを倒す@0r必要があります。		
+tutorial/page_042/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:42;eid:1;line:7	cp932	0	@3r @0r	リーダーは、ターゲッティング時に@3r王冠@0rマークが表示されます。		Select the type of trap you want to remove.
+tutorial/page_042/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:42;eid:1;line:8	cp932	0		また、１列全体がリーダーとして評価されます。		If you have a @3rButterfly Arm@0r, you can remove the trap automatically.
+tutorial/page_042/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:42;eid:1;line:9	cp932	0		１匹だけ残っていても逃走してしまいますので、全滅を心がけてください。		
+tutorial/page_043/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:43;eid:1;line:0	cp932	0		　１２－Ｃ：宝箱の罠		　12-D：What is an Unidentified Item?
+tutorial/page_043/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:43;eid:1;line:2	cp932	0	@3r @0r	ほとんどの宝箱には@3r罠@0rが仕掛けられています。無い方がまれでしょう。		Generally, all found items are @3rUnidentified@0r.
+tutorial/page_043/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:43;eid:1;line:3	cp932	0	@3r @0r	戦闘が終わると、パーティでもっとも@3rＯｐｅｎ　Ｌｏｃｋ@0r能力が高い団員が、		You cannot use Unidentified items.
+tutorial/page_043/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:43;eid:1;line:4	cp932	0		代表して罠を調査し、その可能性を限定していきます。		You have to identify it or take it outside (auto-identify) to unlock it.
+tutorial/page_043/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:43;eid:1;line:6	cp932	0		最終的に、仕掛けられている可能性のある罠が表示されます。		　@3rIdentification@0r
+tutorial/page_043/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:43;eid:1;line:7	cp932	0		解除すべき罠の種類を選択してください。		　　Go to @3rParty Menu@0r→@3rParty@0r→@3rIdentify@0r.
+tutorial/page_043/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:43;eid:1;line:8	cp932	0	@3r @0r	この時、@3r蝶の手@0rがあれば、それを使って罠を自動解除することもできます。		　　The member with the highest @3rIdentify@0r ability will make the attempt.
+tutorial/page_043/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:43;eid:1;line:10	cp932	0	@3r @0r	選択した罠と、仕掛けられている罠が一致すれば@3r１００％解除に成功@0rします。		　　If the member fails, the item may become @3rcursed@0r. When this happens,
+tutorial/page_043/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:43;eid:1;line:11	cp932	0		解除に失敗することはありません。		　　you have to take it outside or use @3rButterfly Powder@0r.
+tutorial/page_043/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:43;eid:1;line:12	cp932	0	@3r @0r	罠が発動するのは、選択した@3r罠が間違っていた@0r場合のみです。		
+tutorial/page_044/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:44;eid:1;line:0	cp932	0		　１２－Ｄ：未鑑定アイテムとは？		　12-E：Getting Treasure Boxes Outside of Ambushes
+tutorial/page_044/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:44;eid:1;line:2	cp932	0	@3r @0r	探索中や戦闘後に発見したアイテムは、基本的にはすべて@3r未鑑定@0rの状態です。		Transporters carrying treasure boxes will always appear at ambushes, but you
+tutorial/page_044/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:44;eid:1;line:3	cp932	0		これら未鑑定品は詳細が判らないだけでなく、そのまま使うことができません。		may also encounter enemies carrying treasure boxes at other @3renemy points@0r.
+tutorial/page_044/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:44;eid:1;line:4	cp932	0		鑑定をしてその正体を探るか、外に持ち出す（自動鑑定が発生）必要があります。		When that happens, you will notice the following differences
+tutorial/page_044/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:44;eid:1;line:6	cp932	0	@3r @0r	　@3r鑑定の実行@0r		　・@3rThere is no Relief@0r, so you can't determine what's inside the treasure box.
+tutorial/page_044/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:44;eid:1;line:7	cp932	0	@3r @0r @3r @0r @3r @0r	　　@3rパーティメニュー@0r→@3rＰａｒｔｙ@0r→@3r鑑定@0rから鑑定を行います。		　・Chests may contain @3ritems other than equipment@0r.
+tutorial/page_044/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:44;eid:1;line:8	cp932	0	@3r @0r	　　パーティ内でもっとも@3rＩｄｅｎｔｉｆｙ@0rが高い団員が代表して実行します。		　・@3rThere are no leaders@0r, so as long as you defeat all enemies, you will always
+tutorial/page_044/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:44;eid:1;line:10	cp932	0	@3r @0r	　　鑑定に失敗すると、一定確率で@3r呪い状態@0rのアイテムとなってしまい、		　・@3rOnly *ambush* treasure boxes contain equipment with Power Up Values@0r…
+tutorial/page_044/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:44;eid:1;line:11	cp932	0	@3r @0r	　　こうなると迷宮外に持ち出すか、@3r蝶の粉@0rを使わないと鑑定はできません。		　…But you may also get equipment with Power Up Values from @3rLineage Types@0r,
+tutorial/page_045/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:45;eid:1;line:0	cp932	0		　１２－Ｅ：待ち伏せ以外での宝箱入手		◆13：Lineage Type
+tutorial/page_045/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:45;eid:1;line:2	cp932	0		待ち伏せなら宝箱を持った輸送隊が確実に現れますが、それ以外に		@3rLineage Types@0r are enemies powered by @3rBlood Crystals@0r.
+tutorial/page_045/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:45;eid:1;line:3	cp932	0	@3r @0r	@3rエネミーポイント@0rの戦闘でも宝箱を持った敵と遭遇することがあります。		To completely eliminate them, you have to take the @3rBlood Crystal@0r from
+tutorial/page_045/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:45;eid:1;line:4	cp932	0		その場合、待ち伏せ時とは以下の点が異なります。		their bodies. Only @3rChosen Ones@0r can do this.
+tutorial/page_045/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:45;eid:1;line:6	cp932	0	@3r @0r	　・@3rレリーフがない@0rため宝箱の中身が推測できません		Defeating @3rLineage Types@0r and getting @3rBlood Crystals@0r is a major objective of
+tutorial/page_045/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:45;eid:1;line:7	cp932	0	@3r @0r	　・宝箱の中身が@3r装備品以外のアイテム@0rの場合もあります		this game. Let's focus on how to defeat @3rLineage Types@0r.
+tutorial/page_045/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:45;eid:1;line:8	cp932	0	@3r @0r	　・@3rリーダーが存在せず@0r、敵を全滅させれば確実に宝箱を入手できます。		
+tutorial/page_045/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:45;eid:1;line:9	cp932	0	@3r @0r	　・待ち伏せ以外の宝箱からは@3r強化値のついた装備品を入手できません@0r。		
+tutorial/page_045/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:45;eid:1;line:10	cp932	0	@3r @0r @3r @0r	　　ただし例外として@3r血統種@0rや@3r宝箱の姿をした魔物@0rからは		
+tutorial/page_045/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:45;eid:1;line:11	cp932	0		　　強化値のついた装備品を入手できることがあります。		
+tutorial/page_046/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:46;eid:0;line:0	cp932	0		◆１３：血統種		　13-A：Wanted Lineages
+tutorial/page_046/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:46;eid:0;line:2	cp932	0	@3r @0r @3r @0r	@3r血統種@0rとは、@3r純血晶@0rにより無限の命を得た敵です。		@3rWanted Lineages@0r lists information on the Lineage Types that
+tutorial/page_046/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:46;eid:0;line:3	cp932	0	@3r @0r	完全に討伐するためには体内の@3r純血晶@0rを奪う必要がありますが、		exist in each labyrinth. You can check it in @3rInfo@0r in the @3rParty Menu@0r.
+tutorial/page_046/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:46;eid:0;line:4	cp932	0	@3r @0r	それができるのは異邦人の中でも特殊な存在である@3r選ばれし者@0rだけです。		
+tutorial/page_046/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:46;eid:0;line:6	cp932	0	@3r @0r @3r @0r	@3r血統種@0rを倒し、@3r純血晶@0rを手に入れることは、ゲームの大きな目的の１つです。		It's useful when you are planning to hunt them down.
+tutorial/page_046/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:46;eid:0;line:7	cp932	0	@3r @0r @3r @0r	@3r純血晶@0rの使い方は後の項目に任せるとして、ここではどのようにして@3r血統種@0rを		Also, if you push the × button in the list, you can read eyewitness reports.
+tutorial/page_046/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:46;eid:0;line:8	cp932	0		倒せばいいのか、そこに焦点を当てて説明します。		These contain hints on @3rhow the Lineage Type appears@0r.
+tutorial/page_047/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:47;eid:1;line:0	cp932	0		　１３－Ａ：血統種手配帳		　13-B：Lineage Type Appearance Pattern
+tutorial/page_047/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:47;eid:1;line:2	cp932	0	@3r @0r	@3r血統種手配帳@0rとは、各迷宮に存在する血統種の情報をまとめたものです。		@3rLineage Types@0r have several appearance patterns.
+tutorial/page_047/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:47;eid:1;line:3	cp932	0	@3r @0r @3r @0r	@3rパーティメニュー@0rの@3rＩｎｆｏ@0rから確認することができます。		
+tutorial/page_047/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:47;eid:1;line:5	cp932	0		血統種の手配書の上で○ボタンを押すと、目撃情報を見ることができます。		　　Like normal enemies, appear randomly or wait at certain locations.
+tutorial/page_047/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:47;eid:1;line:6	cp932	0	@3r @0r	これはこの血統種が@3rどのような条件@0rで出現するかのヒントとなります。		　@3rInterrupt Type@0r
+tutorial/page_047/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:47;eid:1;line:7	cp932	0		血統種を探す際には参考にしてください。		　　Randomly enters battle while fighting a different enemy.
+tutorial/page_047/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:47;eid:1;line:9	cp932	0		その時に○ボタンを押すと、討伐チャレンジの情報に切り替わります。		　　Appears after defeating a certain enemy type several times.
+tutorial/page_047/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:47;eid:1;line:10	cp932	0	@3r @0r	@3r適正レベル@0r以下でその血統種を倒せば、ここに書かれた報酬を入手できます。		　@3rHiding Type@0r
+tutorial/page_048/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:48;eid:1;line:0	cp932	0		　１３－Ｂ：血統種の出現パターン		　13-C：Lineage Type Respawn
+tutorial/page_048/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:48;eid:1;line:2	cp932	0	@3r @0r	@3r血統種@0rには幾つかの出現パターンがあります。		When you defeat a Lineage Type and take the Blood Crystal, they do not
+tutorial/page_048/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:48;eid:1;line:4	cp932	0	@3r @0r	　@3r徘徊・固定タイプ@0r		@3rMagic Stone@0r. This is known as @3rRespawning@0r.
+tutorial/page_048/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:48;eid:1;line:5	cp932	0		　　他の敵と同じく突然出現、あるいは１つの場所に待ち構えているタイプです。		
+tutorial/page_048/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:48;eid:1;line:6	cp932	0	@3r @0r	　@3r乱入タイプ@0r		You can check up on respawning info in @3rWanted Lineages@0r. A skull symbol will 
+tutorial/page_048/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:48;eid:1;line:7	cp932	0		　　他の敵と戦っていると、突然乱入して来るタイプです。		mark labyrinths where a Lineage Type is respawning, and Respawn will appear on
+tutorial/page_048/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:48;eid:1;line:8	cp932	0	@3r @0r	　@3r打倒数タイプ@0r		the Lineage Type's entry in Wanted Lineages.
+tutorial/page_048/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:48;eid:1;line:9	cp932	0		　　特定の敵を一定数以上倒すと出現するタイプです。		
+tutorial/page_048/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:48;eid:1;line:10	cp932	0	@3r @0r	　@3r待ち伏せタイプ@0r		Respawned Lineage Types appear near @3ractivated Magic Stones@0r.
+tutorial/page_048/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:48;eid:1;line:11	cp932	0		　　待ち伏せすると出現するタイプです。		
+tutorial/page_048/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:48;eid:1;line:12	cp932	0	@3r @0r	　@3r特定アイテムタイプ@0r		Caution：Defeating respawned Lineage Types will not earn you any Blood
+tutorial/page_049/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:49;eid:1;line:0	cp932	0		　１３－Ｃ：血統種の再出現		◆14：Slaying Challenge
+tutorial/page_049/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:49;eid:1;line:2	cp932	0		一度打倒し、純血晶を奪った血統種が、本当に復活することは有り得ません。		@3rSlaying Challenges@0r are part of the @3rLineage Type Challenge@0r. You can earn 
+tutorial/page_049/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:49;eid:1;line:3	cp932	0	@3r @0r @3r @0r	ですが一時的に@3r魔石@0rの力によって姿を現すことがあります。それが@3r再出現@0rです。		special @3rrewards@0r by defeating Lineage Types while your party is below the set 
+tutorial/page_049/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:49;eid:1;line:5	cp932	0	@3r @0r	血統種の再出現の情報は@3r血統種手配帳@0rで確認できます。		
+tutorial/page_049/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:49;eid:1;line:6	cp932	0		再出現している迷宮にはドクロの記号が表示されます。		You can only complete the Slaying Challenge @3ronce per Lineage Type@0r. Be careful：
+tutorial/page_049/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:49;eid:1;line:7	cp932	0		そして再出現している血統種の手配書には「Ｒｅｓｐａｗｎ」と表示されます。		if you defeat it without completing the challenge, @3ryou will not have another@0r
+tutorial/page_049/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:49;eid:1;line:9	cp932	0	@3r @0r	再出現した血統種は@3r開放済みの魔石の付近@0rに現れます。		
+tutorial/page_049/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:49;eid:1;line:11	cp932	0	@3r @0r	注意点として、再出現した血統種を討伐しても@3r純血晶は入手できません@0r。		your Wanted Lineages.
+tutorial/page_049/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:49;eid:1;line:12	cp932	0	@3r @0r	また適正レベル以下で倒しても@3r達成報酬は得られません@0r。		
+tutorial/page_050/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:50;eid:0;line:0	cp932	0		◆１４：討伐チャレンジ		　14-A：Completion Rewards and Quest Level
+tutorial/page_050/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:50;eid:0;line:2	cp932	0	@3r @0r	@3r討伐チャレンジ@0rは血統種討伐の挑戦要素です。		To get a reward for defeating a Lineage Type, your party must be below the
+tutorial/page_050/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:50;eid:0;line:3	cp932	0	@3r @0r	血統種を決められたレベル以下のパーティで倒すと、特別な@3r報酬@0rが得られます。		@3rQuest Level@0r. Check each reward and Quest Level in @3rWanted Lineages@0r.
+tutorial/page_050/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:50;eid:0;line:5	cp932	0	@3r @0r	討伐チャレンジは@3r１体の血統種につき１度だけ@0rです。		If even one of your party members are over the Quest Level, you will have the 
+tutorial/page_050/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:50;eid:0;line:6	cp932	0	@3r @0r	もし挑戦せずに倒した場合は@3r２度と挑戦できません@0rので注意してください。		choice of whether or not to attempt the Slaying Challenge.
+tutorial/page_050/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:50;eid:0;line:8	cp932	0		もし討伐に成功した場合、血統種手配帳のその血統種の手配書に		When challenging, those members will temporarily @3rhave their levels lowered@0r
+tutorial/page_050/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:50;eid:0;line:9	cp932	0		「Ａｃｈｉｅｖｅ」と表示されます。		@3rto the Quest Level@0r. Win the battle under those conditions to earn the reward.
+tutorial/page_050/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:50;eid:0;line:11	cp932	0		達成できなくてもゲームの進行に影響はありませんが、		Their equipment and Skill Points will remain unchanged.
+tutorial/page_050/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:50;eid:0;line:12	cp932	0		腕に自信のある異邦人はぜひ挑戦してみてください。		
+tutorial/page_051/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:51;eid:1;line:0	cp932	0		　１４－Ａ：達成報酬と適正レベル		◆15：Divinity
+tutorial/page_051/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:51;eid:1;line:2	cp932	0	@3r @0r	血統種から報酬を得るには@3r適正レベル@0r以下のパーティで勝利しなくてはなりません。		@3rDivinities@0r are powers given by the gods to their @3rVessel@0r.
+tutorial/page_051/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:51;eid:1;line:3	cp932	0	@3r @0r	血統種ごとの報酬と適正レベルは@3r血統種手配帳@0rで確認できます。		You will need @3rMorale@0r to use them.
+tutorial/page_051/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:51;eid:1;line:5	cp932	0		もしパーティにいる団員のレベルが１人でも適正レベルを上回っている場合、		By gifting @3rBlood Crystals@0r, you can learn the godly powers, @3rDivinities@0r.
+tutorial/page_051/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:51;eid:1;line:6	cp932	0		討伐チャレンジを行うかどうかを選択できます。		@3rRiu@0r, @3rMarilith@0r, and @3rAlm@0r all have different Divinities to teach.
+tutorial/page_051/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:51;eid:1;line:8	cp932	0	@3r @0r	挑戦時、適正レベルを上回る団員のレベルが一時的に@3r適正レベルまで低下します@0r。		　@3rUsing Divinities@0r
+tutorial/page_051/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:51;eid:1;line:9	cp932	0		その状態で討伐に成功すれば報酬を入手できます。		　　In battle, if you select @3rDivinity@0r as the member's command,
+tutorial/page_051/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:51;eid:1;line:10	cp932	0		レベルの低下した団員のＨＰとＭＰ、スキルとスペルは適正レベル相当となります。		　　the Divinities will be displayed. Select the Divinity you want to use.
+tutorial/page_051/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:51;eid:1;line:11	cp932	0		装備品や特性値はそのままです。		　　Divinities are very powerful.
+tutorial/page_052/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:52;eid:0;line:0	cp932	0		◆１５：神気スキル		　15-A：How to increase Morale
+tutorial/page_052/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:52;eid:0;line:2	cp932	0	@3r @0r @3r @0r	@3r神気スキル@0rとは、@3r器の者@0rから授かる神の加護の力です。		@3rMorale@0r will increase when you damage an enemy, receive damage from
+tutorial/page_052/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:52;eid:0;line:3	cp932	0	@3r @0r	使用には@3r士気@0rが必要です。		an enemy, or use specific skills.
+tutorial/page_052/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:52;eid:0;line:5	cp932	0	@3r @0r @3r @0r	@3r純血晶@0rを一定数渡すと、それぞれの神の力を@3r神気スキル@0rとして習得します。		You will need Morale when using Divinities or Ambushing.
+tutorial/page_052/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:52;eid:0;line:6	cp932	0	@3r @0r @3r @0r @3r @0r	@3rリウ@0r・@3rマリリス@0r・@3rアルム@0r、それぞれで習得できる神気は異なります。		
+tutorial/page_052/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:52;eid:0;line:8	cp932	0	@3r @0r	　@3r神気スキルの使用@0r		
+tutorial/page_052/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:52;eid:0;line:9	cp932	0	@3r @0r	　　戦闘中、１人目のコマンドに表示される@3rＤｉｖｉｎｉｔｙ@0rを選択すると、		
+tutorial/page_052/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:52;eid:0;line:10	cp932	0		　　神気スキルのリストが表示されます。使いたい神気スキルを選択して下さい。		
+tutorial/page_052/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:52;eid:0;line:11	cp932	0		　　神気スキルは非常に強力です。		
+tutorial/page_052/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:52;eid:0;line:12	cp932	0		　　うまく使いこなせば、戦闘で大いに役立つでしょう。		
+tutorial/page_053/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:53;eid:1;line:0	cp932	0		　１５－Ａ：士気をためるには？		　15-B：Divinities as countermeasures to Surprise Attacks
+tutorial/page_053/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:53;eid:1;line:2	cp932	0	@3r @0r	@3r士気@0rは、敵にダメージを与えた時や、敵からダメージを受けた時、		You can perform a Divinity when an enemy @3rSurprise Attacks@0r you.
+tutorial/page_053/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:53;eid:1;line:3	cp932	0		また特定のスキルを使用した時に増加します。		(Only some Divinities can be performed in this instance)
+tutorial/page_053/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:53;eid:1;line:5	cp932	0		神気スキルの使用・待ち伏せの実行時に消費します。		　
+tutorial/page_054/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:54;eid:1;line:0	cp932	0		　１５－Ｂ：奇襲への対抗手段としての神気スキル		◆16：Guard Counter
+tutorial/page_054/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:54;eid:1;line:2	cp932	0	@3r @0r	敵から@3r奇襲@0rを受けた時、それに対抗して神気スキルを発動する事ができます。		@3rGuard Counter@0r is a secret technique allowing a party member to counterattack 
+tutorial/page_054/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:54;eid:1;line:3	cp932	0		（対抗手段としては発動できない神気スキルも存在します）		when targeted by an enemy. What's especially useful is that this counter @3ralways 
+tutorial/page_054/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:54;eid:1;line:4	cp932	0		この時、一部の神気スキルは特別な効果を発揮します。		hits its target@0r, and that it has a higher than usual chance of @3rknocking out@0r 
+tutorial/page_054/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:54;eid:1;line:6	cp932	0	@3r @0r	　@3r天竜の翼@0r		Skillful use of this technique can turn the tide of battle.
+tutorial/page_054/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:54;eid:1;line:7	cp932	0		　　対抗して使用すると、敵の奇襲を無効化して通常の戦闘になります。		
+tutorial/page_054/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:54;eid:1;line:8	cp932	0		　　Ⅱ・Ⅲの場合には、無効化するだけでなく、こちらの先制攻撃となります。		When you progress far enough in the game, all party members will be able to use
+tutorial/page_054/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:54;eid:1;line:10	cp932	0	@3r @0r @3r @0r	　@3r一斉突撃@0r・@3r十字突撃@0r		
+tutorial/page_054/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:54;eid:1;line:11	cp932	0		　　カウンター攻撃となり、威力が強化されます。		
+tutorial/page_055/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:55;eid:0;line:0	cp932	0		◆１６：ガードカウンター		　16-A：Conditions for Activating Guard Counter
+tutorial/page_055/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:55;eid:0;line:2	cp932	0	@3r @0r	@3rガードカウンター@0rは団員が敵の標的となった時に反撃を行う秘技です。		Guard Counter will only be activated if a party member is currently using @3rDefend@0r.
+tutorial/page_055/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:55;eid:0;line:3	cp932	0	@3r @0r @3r @0r	特徴は@3r反撃が必ず命中すること@0rと、反撃を受けた敵が@3r気絶@0rしやすいことです。		That member must be equipped with @3ra weapon matching the enemy's attack type@0r.
+tutorial/page_055/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:55;eid:0;line:4	cp932	0	@3r @0r	気絶した敵は@3r１ターンの間行動ができず、攻撃を回避することもできません@0r。		There are two types of Guard Counters, which are activated based on the 
+tutorial/page_055/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:55;eid:0;line:5	cp932	0		うまく発動させれば一発逆転を狙うこともできます。		combination of enemy attack and party member's equipped weapon.
+tutorial/page_055/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:55;eid:0;line:7	cp932	0		ガードカウンターはシナリオが進行するとすべての団員が使えるようになります。		　@3rPhysical@0r：Equipped with @3rany weapon except for a Wand or Bow@0r
+tutorial/page_056/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:56;eid:1;line:0	cp932	0		　１６－Ａ：ガードカウンターの発動条件		　16-B：Guard Counter Activation Probability
+tutorial/page_056/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:56;eid:1;line:2	cp932	0	@3r @0r	ガードカウンターは団員が@3rＤｅｆｅｎｄ@0rを選んでいる時のみ発動します。		Each party member has a @3r100% chance of using Guard Counter the 1st time@0r.
+tutorial/page_056/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:56;eid:1;line:3	cp932	0	@3r @0r	ただしその時、@3r敵の攻撃に合わせた武器@0rを装備している必要があります。		However, @3rthe probability is halved from the 2nd time onward@0r.
+tutorial/page_056/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:56;eid:1;line:4	cp932	0		武器と敵の攻撃の組み合わせで、ガードカウンターには２つのタイプがあります。		
+tutorial/page_056/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:56;eid:1;line:6	cp932	0	@3r @0r @3r @0r	　@3r物理タイプ@0r：@3r軽刃・異刃・特器・拳刃・重刃・鈍器・長柄@0rの武器を装備		resistance. These enemies @3rmay not be knocked out@0r, even if you successfully
+tutorial/page_056/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:56;eid:1;line:7	cp932	0	@3r @0r	　　　　　　　→敵の@3r物理攻撃@0rの対象となった時にガードカウンター発動		use Guard Counter. Certain types are more likely to exhibit that resistance.
+tutorial/page_056/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:56;eid:1;line:9	cp932	0	@3r @0r @3r @0r	　@3r魔法タイプ@0r：@3r杖・弓@0rの武器を装備		　・@3rInsubstantial Enemies@0r：e.g. Ghosts and slimes
+tutorial/page_056/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:56;eid:1;line:10	cp932	0	@3r @0r	　　　　　　　→敵の@3r魔法攻撃@0rの対象となった時にガードカウンター発動		　・@3rHuge Lineage Types@0r：Non-Lineage Type huge enemies are vulnerable.
+tutorial/page_057/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:57;eid:1;line:0	cp932	0		　１６－Ｂ：ガードカウンターの発動率		◆17：Battle Awareness
+tutorial/page_057/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:57;eid:1;line:2	cp932	0	@3r @0r	各団員のガードカウンターは@3r１回目は必ず発動します@0r。		Some enemies will have the @3rBattle Awareness@0r ability. @3rSkills and spells will
+tutorial/page_057/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:57;eid:1;line:3	cp932	0	@3r @0r	ただし@3r２回目からは発動率が半分@0rになります。		only be effective once@0r on enemies with Battle Awareness. If you used the same
+tutorial/page_057/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:57;eid:1;line:5	cp932	0		また敵の中には気絶に耐性があるため、気絶しにくいものもいます。		
+tutorial/page_057/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:57;eid:1;line:6	cp932	0	@3r @0r	そのような敵はガードカウンターが発動しても@3r気絶しないことがあります@0r。		Enemies with Battle Awareness will @3rflash red when selected with the cursor@0r. 
+tutorial/page_057/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:57;eid:1;line:7	cp932	0		気絶しにくい敵には傾向があります。		When you spot them, be careful how you use your skills and spells.
+tutorial/page_057/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:57;eid:1;line:9	cp932	0	@3r @0r	　・@3r実体のない敵@0r　　　　　：例えば幽霊やスライムなど		Try varying your tactics from skill and spell use when fighting these enemies.
+tutorial/page_057/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:57;eid:1;line:10	cp932	0	@3r @0r	　・@3r巨大な血統種@0r　　　　　：血統種以外の巨大な敵にはほぼ有効		
+tutorial/page_057/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:57;eid:1;line:11	cp932	0	@3r @0r	　・@3r種族が魔族や神の血統種@0r：ただし下位の魔族には有効		　・Divinities：Divinities cannot be predicted by Battle Awareness
+tutorial/page_058/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:58;eid:0;line:0	cp932	0		◆１７：見切り		◆18：Absent Status
+tutorial/page_058/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:58;eid:0;line:2	cp932	0	@3r @0r	敵の中には@3r見切り@0rの能力を持つものがいます。		Some enemy attacks may change a party member's status to @3rAbsent@0r.
+tutorial/page_058/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:58;eid:0;line:3	cp932	0	@3r @0r	見切りを持つ敵には、その敵を標的にした@3rスキルやスペルが１度しか効きません@0r。		Absent allies will no longer be displayed onscreen. @3rTheir HP will be halved@0r,
+tutorial/page_058/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:58;eid:0;line:4	cp932	0	@3r @0r	もし同じスキルやスペルで攻撃を行うと、回避されるだけでなく@3r反撃を受けます@0r。		and they will be @3rincapable of any action@0r as long as they remain Absent.
+tutorial/page_058/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:58;eid:0;line:6	cp932	0	@3r @0r	見切りを行う敵は@3rカーソルで選択すると赤く点滅@0rします。		Absent allies will automatically return when enough turns have passed, but you
+tutorial/page_058/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:58;eid:0;line:7	cp932	0		そのような敵がいる場合はスキルやスペルの使用に気をつけましょう。		can also retrieve them by @3rdefeating the enemy who removed them@0r. Make
+tutorial/page_058/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:58;eid:0;line:9	cp932	0		見切りを持つ敵と戦う時はスキルやスペル以外の戦術も活用しましょう。		
+tutorial/page_058/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:58;eid:0;line:11	cp932	0		　・神気スキル　　　：神気スキルは見切られません		
+tutorial/page_058/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:58;eid:0;line:12	cp932	0		　・アイテム　　　　：アイテムによる攻撃は見切られません		　・Equip weapons or armor with the @3rEscape Resistance@0r attribute
+tutorial/page_059/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:59;eid:0;line:0	cp932	0		◆１８：離脱状態		◆19：Leveling Up Members
+tutorial/page_059/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:59;eid:0;line:2	cp932	0	@3r @0r	敵の攻撃で団員が@3r離脱状態@0rになることがあります。		Members will gain @3rEXP@0r (@3rExperience Points@0r) in battles, leveling up class
+tutorial/page_059/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:59;eid:0;line:3	cp932	0		離脱状態となった団員は画面内から表示が消えてしまいます。		and growing their abilities.
+tutorial/page_059/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:59;eid:0;line:4	cp932	0	@3r @0r @3r @0r	その時に@3rＨＰが半減@0rし、離脱状態が終わるまで@3r一切の行動が不能@0rとなります。		
+tutorial/page_059/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:59;eid:0;line:6	cp932	0		離脱状態はターンが経過すると自動で回復しますが、		command in @3rMember Status@0r.
+tutorial/page_059/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:59;eid:0;line:7	cp932	0	@3r @0r	@3r団員を離脱状態にした敵を倒しても回復@0rすることができます。		
+tutorial/page_059/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:59;eid:0;line:8	cp932	0		攻撃を行った敵を優先的に倒しましょう。		For every level, you will gain 1 Bonus Point you can use to increase one of the
+tutorial/page_059/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:59;eid:0;line:10	cp932	0		離脱状態は以下のような方法で事前に対策を取ることもできます。		new spells or skills, and MP will increase.
+tutorial/page_059/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:59;eid:0;line:12	cp932	0	@3r @0r	　・@3r離脱抵抗@0rの特性を持つ武器や防具を装備		But, members who have @3rjob-changed@0r only gain Bonus Points after they
+tutorial/page_060/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:60;eid:0;line:0	cp932	0		◆１９：団員のレベルアップ		　19-A：Learning Skills
+tutorial/page_060/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:60;eid:0;line:2	cp932	0	@3r @0r @3r @0r	団員は戦闘で@3rＥＸＰ@0r（@3r経験値@0r）を貯めることで、クラスのレベルを上げ、		When a member levels up, they can learn @3rskills@0r.
+tutorial/page_060/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:60;eid:0;line:3	cp932	0		その能力を成長させることができます。		Classes have set skills they can learn when they reach a certain level.
+tutorial/page_060/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:60;eid:0;line:5	cp932	0	@3r @0r	レベルアップはＥＸＰが一定の数値に達した状態で、@3r団員ステータス@0rから		Some skills can be used during investigations. By learning more
+tutorial/page_060/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:60;eid:0;line:6	cp932	0	@3r @0r	@3rＬｅｖｅｌ　Ｕｐ@0rコマンドを実行することで行うことができます。		skills, the members will get even stronger.
+tutorial/page_060/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:60;eid:0;line:8	cp932	0		１レベル上昇するごとに新たなボーナスポイントを１つ入手し、		
+tutorial/page_060/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:60;eid:0;line:9	cp932	0		特性値の一つを１成長させることができます。さらにＨＰが上昇します。		
+tutorial/page_060/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:60;eid:0;line:10	cp932	0		クラスによっては新しいスペルやスキルの習得、ＭＰの上昇も起こります。		
+tutorial/page_060/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:60;eid:0;line:12	cp932	0	@3r @0r	ただし@3r転職後@0rの団員の場合、特性値の成長は		
+tutorial/page_061/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:61;eid:1;line:0	cp932	0		　１９－Ａ：スキルの習得		　19-B：Learning Spells
+tutorial/page_061/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:61;eid:1;line:2	cp932	0	@3r @0r	団員がレベルアップした際、@3rスキル@0rを習得することがあります。		Wizards, Clerics, and Clockers learn @3rspells@0r as they level up.
+tutorial/page_061/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:61;eid:1;line:3	cp932	0		スキルは現在のクラスに固有のものを決まったレベルで習得していきます。		The spells they learn will be determined by their class
+tutorial/page_061/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:61;eid:1;line:5	cp932	0		スキルには戦闘中だけでなく、探索中に効果を発揮するものなどもあり、		
+tutorial/page_061/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:61;eid:1;line:6	cp932	0		習得していくことで団員はより強力に成長していきます。		After job changing, if you equip the Stock Skill which lets you learn magic, you
+tutorial/page_062/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:62;eid:1;line:0	cp932	0		　１９－Ｂ：スペルの習得		◆20：Class Change
+tutorial/page_062/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:62;eid:1;line:2	cp932	0		ウィザード・クレリック・クロッカーでは、		@3rClass Change@0r is changing a member's current class to a different class.
+tutorial/page_062/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:62;eid:1;line:3	cp932	0	@3r @0r	レベルアップ時に@3rスペル@0rを習得する事があります。		
+tutorial/page_062/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:62;eid:1;line:4	cp932	0		習得するスペルはレベル・クラスごとに決まっています。		When you perform a class change, level will be @3rhalved@0r (or reduced to 1, if 
+tutorial/page_062/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:62;eid:1;line:6	cp932	0		転職後に、魔法を習得するストックスキルを装備すると、		Also, @3rhalf@0r of the previous HP/MP will be added as a bonus to the new class's
+tutorial/page_062/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:62;eid:1;line:7	cp932	0		本来は魔法が使えないクラスでもスペルを使うことができるようになります。		HP/MP. In other words, you can keep at least half.
+tutorial/page_062/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:62;eid:1;line:9	cp932	0		物理戦闘が得意なキャラ（前衛）にスペルも習得させたい時、		All the skills from the previous class will be carried over as @3rStock Skills@0r.
+tutorial/page_062/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:62;eid:1;line:10	cp932	0		あるいはスペルを得意とするキャラに多様なスペルを習得させたい時などには、		You can use those skills if you set them in the @3rSkill Slots@0r, but Skill Slots 
+tutorial/page_062/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:62;eid:1;line:11	cp932	0		転職を利用しましょう。		are limited (3 to begin with. 10 max). You can add additional Skill Slots with 
+tutorial/page_063/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:63;eid:0;line:0	cp932	0		◆２０：転職		◆21：Element and Type
+tutorial/page_063/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:63;eid:0;line:2	cp932	0	@3r @0r	@3r転職@0rとは、現在のクラスから別クラスへと、クラスを変更することを意味します。		Some equipment is @3rimbued with elements@0r such as fire or water,
+tutorial/page_063/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:63;eid:0;line:4	cp932	0	@3r @0r	転職するとレベルは@3r半減@0rします（フリーマンへ転職した時のみ１になります）。		Also, each attack spell has an @3relement@0r.
+tutorial/page_063/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:63;eid:0;line:5	cp932	0	@3r @0r	ただし@3r特性値@0rはそのまま引き継がれます。		
+tutorial/page_063/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:63;eid:0;line:6	cp932	0	@3r @0r	また、転職後のＨＰ・ＭＰには、転職前のＨＰ・ＭＰの@3r半分@0rがボーナスとして		Elemental attacks can cause great damage to enemies weak to that element.
+tutorial/page_063/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:63;eid:0;line:7	cp932	0		加算されます。つまり最低でも半分は維持されることになります。		However, some enemies are strong against certain elements.
+tutorial/page_063/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:63;eid:0;line:9	cp932	0	@3r @0r	前クラスで習得したスキルは、すべて@3rストックスキル@0rとして持ち越されます。		Some enemies @3rcannot be harmed@0r except by weapons with these special
+tutorial/page_063/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:63;eid:0;line:10	cp932	0	@3r @0r	ストックスキルは@3rスキルスロット@0rにセットすれば、従来通りに使用可能ですが、		attributes. For example, @3rImmortal@0r and @3rSpirit@0r type enemies, and those
+tutorial/page_063/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:63;eid:0;line:11	cp932	0		スキルスロットの数には限りがあります（初期状態では３つ。最大で１０）。		@3rimmune to physical attacks@0r. Make sure to familiarize yourself with your
+tutorial/page_063/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:63;eid:0;line:12	cp932	0	@3r @0r	スキルスロットの数は@3r奥義の器@0rを使用することで追加されます。		equipment's attributes before you take on enemies like that.
+tutorial/page_064/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:64;eid:0;line:0	cp932	0		◆２１：属性と種別		　21-A：Element
+tutorial/page_064/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:64;eid:0;line:2	cp932	0	@3r @0r	装備品の中には、火や水などの属性に対する効果である@3r属性付与@0rや、		There are four elements that can be imbued on items or used in attack
+tutorial/page_064/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:64;eid:0;line:3	cp932	0	@3r @0r	特定の敵に対して有利不利がある@3r種別付与@0rの性質を持つ物があります。		spells; earth, fire, water, thunder. They all have strengths and weaknesses.
+tutorial/page_064/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:64;eid:0;line:4	cp932	0	@3r @0r	また、各種攻撃スペルもそれぞれ対応した@3r属性@0rを持ちます。		
+tutorial/page_064/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:64;eid:0;line:6	cp932	0		属性や種別の付与があると、弱点属性や特定種別の敵に対して、より大ダメージを		
+tutorial/page_064/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:64;eid:0;line:7	cp932	0		与えたり、反対にそれらの敵からのダメージを軽減したりする事が出来ます。		　@3rFire Element@0r：Strong against Earth but weak to Water
+tutorial/page_064/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:64;eid:0;line:9	cp932	0	@3r @0r @3r @0r @3r @0r	特に、種別が@3r不死@0r・@3r精霊@0rに属する敵と@3r物理無効@0rの能力を持つ敵には、		　@3rWater Element@0r：Strong against Fire but weak to Thunder
+tutorial/page_064/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:64;eid:0;line:10	cp932	0	@3r @0r	これらに効果のある武器でないと@3rダメージが通りません@0r。		
+tutorial/page_064/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:64;eid:0;line:11	cp932	0		そういった敵に挑む際は事前に武器の情報を確認しておきましょう。		　@3rThunder Element@0r：Strong against Water
+tutorial/page_065/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:65;eid:1;line:0	cp932	0		　２１－Ａ：属性		　21-B：Type
+tutorial/page_065/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:65;eid:1;line:2	cp932	0		アイテムに付与されている属性、あるいは攻撃スペルが持つ属性には、		There are multiple types. @3rHuman@0r, @3rCreature@0r, @3rImmortal@0r, @3rSpirit@0r, @3rDemon@0r,
+tutorial/page_065/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:65;eid:1;line:3	cp932	0		土・火・水・雷の４つがあり、それぞれ以下の優劣関係を持ちます。		and @3rGod@0r. Effects will be listed in the equipment description.
+tutorial/page_065/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:65;eid:1;line:5	cp932	0	@3r @0r	　@3r土属性@0r：火に不利		　　　Not Listed - For weapons：Regular damage For armor：Regular damage
+tutorial/page_065/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:65;eid:1;line:7	cp932	0	@3r @0r	　@3r火属性@0r：土に有利、水に不利		
+tutorial/page_065/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:65;eid:1;line:9	cp932	0	@3r @0r	　@3r水属性@0r：火に有利、雷に不利		　　　Not Listed - No damage
+tutorial/page_065/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:65;eid:1;line:11	cp932	0	@3r @0r	　@3r雷属性@0r：水に有利		
+tutorial/page_066/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:66;eid:1;line:0	cp932	0		　２１－Ｂ：種別		　21-C：Strategies for Immortals and Spirits
+tutorial/page_066/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:66;eid:1;line:2	cp932	0	@3r @0r @3r @0r @3r @0r @3r @0r @3r @0r @3r @0r	種別には@3r獣人@0r・@3r生物@0r・@3r不死@0r・@3r精霊@0r・@3r魔族@0r・@3r神@0rが存在し、		@3rImmortals@0r and @3rSpirits@0r are tough enemies that normal weapons won't work on.
+tutorial/page_066/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:66;eid:1;line:3	cp932	0		装備品の付与効果は以下のように表示されます。		If you don't have any weapons with effects, try the following
+tutorial/page_066/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:66;eid:1;line:5	cp932	0		　　　無表記 - 武器の場合：通常ダメージ　防具の場合：通常ダメージ		　Use the @3rWizard@0r skill @3rMagic Weapon@0r
+tutorial/page_066/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:66;eid:1;line:6	cp932	0		　　◎表記　 - 武器の場合：大ダメージ　　防具の場合：ダメージ低減		　　Temporarily makes one member's weapon effective against @3rSpirit@0r types.
+tutorial/page_066/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:66;eid:1;line:8	cp932	0	@3r @0r @3r @0r	　※@3r不死@0r・@3r精霊@0rに対する武器の場合の表記（特殊な表記になります）		　Use @3rCleric@0r skill @3rHoly Weapon@0r
+tutorial/page_066/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:66;eid:1;line:9	cp932	0		　　　無表記 - 効果なし		　　Temporarily makes one member's weapon effective against @3rImmortal@0r types.
+tutorial/page_066/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:66;eid:1;line:10	cp932	0		　　@○表記　 - 通常ダメージ		　　
+tutorial/page_067/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:67;eid:1;line:0	cp932	0		　２１－Ｃ：不死・精霊への対抗方法		　21-D：Strategies for Enemies Immune to Physical Attacks
+tutorial/page_067/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:67;eid:1;line:2	cp932	0	@3r @0r @3r @0r	通常の武器が効かない@3r不死@0r・@3r精霊@0rはとても厄介な相手です。		The butterflies you can fight at the Butterfly Nests and some other strong 
+tutorial/page_067/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:67;eid:1;line:3	cp932	0		効果のある武器がない場合には、以下の方法で対抗しましょう。		enemies are @3rimmune to weapon attacks@0r. You can deal with such adversaries 
+tutorial/page_067/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:67;eid:1;line:5	cp932	0	@3r @0r @3r @0r	　@3rウィザード@0rのスキル　@3rマジックウェポン@0rを使う		
+tutorial/page_067/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:67;eid:1;line:6	cp932	0	@3r @0r	　　一時的にパーティ１人の武器を@3r精霊@0rに有効なものにします。		　@3rUse Elemental Weapons@0r
+tutorial/page_067/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:67;eid:1;line:8	cp932	0	@3r @0r @3r @0r	　@3rクレリック@0rのスキル　@3rホーリーウェポン@0rを使う		　　regular weapon. If your weapon's element is weak against the enemy's
+tutorial/page_067/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:67;eid:1;line:9	cp932	0	@3r @0r	　　一時的にパーティ１人の武器を@3r不死@0rに有効なものにします。		　　element, its effectiveness may fall still further, but you will still have a
+tutorial/page_067/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:67;eid:1;line:11	cp932	0	@3r @0r	　@3r攻撃魔法を使う@0r		
+tutorial/page_067/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:67;eid:1;line:12	cp932	0	@3r @0r @3r @0r	　　一般的に魔法は@3r不死@0r・@3r精霊@0rにも効果があります。		　@3rUse Attack Magic@0r
+tutorial/page_068/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:68;eid:1;line:0	cp932	0		　２１－Ｄ：物理無効の敵への対抗方法		◆22：Unique Items
+tutorial/page_068/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:68;eid:1;line:2	cp932	0	@3r @0r	蝶の巣で戦える蝶や一部の強敵には@3r武器による攻撃が効かない@0rものがいます。		There are things called @3runique items@0r.
+tutorial/page_068/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:68;eid:1;line:3	cp932	0		そういった相手には、以下の方法で対抗しましょう。		These are rare items, many of which have elemental attributes or special effects.
+tutorial/page_068/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:68;eid:1;line:5	cp932	0	@3r @0r	　@3r属性のある武器を使う@0r		
+tutorial/page_068/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:68;eid:1;line:6	cp932	0	@3r @0r	　　@3r土・火・水・雷@0rいずれかの属性のついている武器ならば、		With unique items, once you find one, @3rit's harder to find more@0r of the same type.
+tutorial/page_068/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:68;eid:1;line:7	cp932	0		　　通常よりダメージは下がるものの効果があります。		You will have a lower chance of finding doubles of unique items you've already
+tutorial/page_068/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:68;eid:1;line:8	cp932	0		　　その時に自分の武器の属性が相手の属性に対して不利なものだと		found in treasure boxes.
+tutorial/page_068/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:68;eid:1;line:9	cp932	0		　　さらに威力は下がりますが、それでもダメージを与えることは可能です。		
+tutorial/page_068/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:68;eid:1;line:11	cp932	0	@3r @0r	　@3r攻撃魔法を使う@0r		
+tutorial/page_068/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:68;eid:1;line:12	cp932	0	@3r @0r	　　ただし@3r属性@0rには注意してください。		
+tutorial/page_069/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:69;eid:0;line:0	cp932	0		◆２２：ユニークアイテム		◆23：Equipment Items with effects and the Cursed condition
+tutorial/page_069/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:69;eid:0;line:2	cp932	0	@3r @0r	装備品の中には@3rユニークアイテム@0rと呼ばれるものがあります。		Some equipment has @3reffects@0r.
+tutorial/page_069/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:69;eid:0;line:3	cp932	0		それらは珍しい品物で、属性や付与効果を持っているものが多いです。		These items have the effects written in the descriptions.
+tutorial/page_069/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:69;eid:0;line:4	cp932	0		手に入れることができれば、戦闘を優位に進めることができるでしょう。		(When they don't have descriptions, push @3r△ button@0r to check)
+tutorial/page_069/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:69;eid:0;line:6	cp932	0	@3r @0r	ユニークアイテムの特徴として@3r２個目以降の入手が困難@0rです。		Items that have effects will not @3rbreak@0r, no matter how many times you use it.
+tutorial/page_069/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:69;eid:0;line:7	cp932	0		一度手に入れたユニークアイテムは、以後宝箱から出にくくなります。		But, it may become cursed when using it.
+tutorial/page_070/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:70;eid:0;line:0	cp932	0		◆２３：使うと効果のある装備品と呪い状態		◆24：Equipment Cursed by Enemy Attacks
+tutorial/page_070/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:70;eid:0;line:2	cp932	0	@3r @0r	装備品の中には@3r使用効果@0rのあるものがあります。		Some enemies have the ability to @3rcurse@0r your weapons and armor.
+tutorial/page_070/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:70;eid:0;line:3	cp932	0		このようなアイテムは、説明文に使用効果が書いてあります。		Cursed gear loses its effectiveness, lowering its attack or defensive power.
+tutorial/page_070/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:70;eid:0;line:4	cp932	0	@3r @0r	（説明が表示されない所では@3r△ボタン@0rで詳細情報を確認してみてください。）		It also prevents you from using Guard Counter, lowering your number of attacks 
+tutorial/page_070/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:70;eid:0;line:6	cp932	0	@3r @0r	効果のある装備品は何度使っても@3r壊れません@0r。		
+tutorial/page_070/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:70;eid:0;line:7	cp932	0	@3r @0r	ですが、使っていると突然@3r呪い状態@0rになる事があります。		Curses laid on your gear by enemy attacks @3rwill be lifted at the end of the@0r
+tutorial/page_070/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:70;eid:0;line:9	cp932	0		そうなると、アイテムには装備としての効果が無くなってしまいます。		
+tutorial/page_070/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:70;eid:0;line:10	cp932	0		使用もできなくなるので注意してください。		To check during battle whether or not your gear has been cursed,
+tutorial/page_070/line_12	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:70;eid:0;line:12	cp932	0	@3r @0r @3r @0r	@3r呪い状態@0rになったアイテムは、@3r蝶の粉@0rを使ってその状態を解除するか、		
+tutorial/page_071/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:71;eid:0;line:0	cp932	0		◆２４：敵の攻撃による装備品の呪縛		◆25：Sub Members and Individual Training
+tutorial/page_071/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:71;eid:0;line:2	cp932	0	@3r @0r	敵の中には、こちらの武器や防具を@3r呪い状態@0rにする能力を持つものがいます。		It's nice to create sub members early on in the game.
+tutorial/page_071/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:71;eid:0;line:3	cp932	0		呪い状態になった装備品は効果が無くなるため、攻撃力や防御力が低下します。		
+tutorial/page_071/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:71;eid:0;line:4	cp932	0		またガードカウンターが使えなくなり、攻撃回数も１回となります。		　@3rThey will collect money (C) randomly@0r
+tutorial/page_071/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:71;eid:0;line:6	cp932	0	@3r @0r	敵によって呪縛された装備品は@3r戦闘が終了すると呪い状態が解除されます@0r。		　　Even though it's not much, it will come in handy early on.
+tutorial/page_071/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:71;eid:0;line:7	cp932	0	@3r @0r	戦闘中に呪いを解きたい場合は@3r蝶の粉@0rを使用しましょう。		　　
+tutorial/page_071/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:71;eid:0;line:9	cp932	0		戦闘中に自分の装備品が呪われているかどうかを確認したい場合、		　　Standby members will collect experience points the same way.
+tutorial/page_071/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:71;eid:0;line:10	cp932	0	@3r @0r @3r @0r	@3rＩｔｅｍ@0r→@3r装備確認@0rで調べることができます。		　　You have to level them up manually, but the higher level they are, the more
+tutorial/page_072/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:72;eid:0;line:0	cp932	0		◆２５：予備の団員と自己鍛錬		　25-A：Freeman Activities
+tutorial/page_072/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:72;eid:0;line:2	cp932	0		予備の団員を早めに作成しておくと、少しいいことがあります。		@3rFreeman@0r class members @3rcannot be added to your party@0r, so they are always
+tutorial/page_072/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:72;eid:0;line:4	cp932	0	@3r @0r	　@3rお金（Ｃ）を勝手に稼いでくれる@0r		
+tutorial/page_072/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:72;eid:0;line:5	cp932	0		　　待機している団員は経過した時間に応じて、資金を入手します。		Freemen don't go on adventures and only gain experience through their
+tutorial/page_072/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:72;eid:0;line:6	cp932	0		　　わずかとはいえ、序盤では貴重な足しになるでしょう。		independent training, so they are harder to train than other classes. If you
+tutorial/page_072/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:72;eid:0;line:8	cp932	0	@3r @0r	　@3r経験値も勝手に稼いでくれる@0r		
+tutorial/page_072/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:72;eid:0;line:9	cp932	0		　　経過した時間に応じて、経験値も入手します。		　・Lowering the price of merchandise and Power Ups at the Shop
+tutorial/page_072/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:72;eid:0;line:10	cp932	0		　　レベルアップは手動となりますが、成長すると入手量も増加します。		　・Reducing the time needed to Recover or Revive at the Base
+tutorial/page_073/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:73;eid:1;line:0	cp932	0		　２５－Ａ：フリーマンの活用		◆26：Attacks aren't getting through!
+tutorial/page_073/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:73;eid:1;line:2	cp932	0	@3r @0r @3r @0r	クラスが@3rフリーマン@0rの団員は@3rパーティに加入できない@0rため、		The easiest way to resolve this is to raise your @3rlevel@0r.
+tutorial/page_073/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:73;eid:1;line:3	cp932	0		常に予備の団員としてギルドにいることになります。		If you are faster than the enemy (higher @3rAGI@0r), you're more likely to hit.
+tutorial/page_073/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:73;eid:1;line:5	cp932	0		冒険に出ないフリーマンは自己鍛錬でしか経験値を得られないため、		Next, try using @3rHit@0r spells that increase accuracy and @3rSlow@0r spells that lower
+tutorial/page_073/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:73;eid:1;line:6	cp932	0		他のクラスの団員より成長させるのが困難です。		enemy evasion. You can @3rstack the effects up to ±10@0r, so keep using them!
+tutorial/page_073/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:73;eid:1;line:7	cp932	0	@3r @0r	しかし成長すると@3rパーティの活動が有利@0rになるスキルを習得します。		If you use items with effects, even members that can't use spells can help.
+tutorial/page_073/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:73;eid:1;line:9	cp932	0		　・商店の商品の価格や強化費用が安くなる		Also, the Divinity @3rDragon Fist@0r is very useful.
+tutorial/page_073/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:73;eid:1;line:10	cp932	0		　・居住区での蘇生や療養にかかる時間が短くなる		It reduces enemy accuracy and evasion at the same time, so your attack will be
+tutorial/page_073/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:73;eid:1;line:11	cp932	0		　・予備の団員の獲得するお金（Ｃ）や経験値が増える		more accurate and you will have a higher chance of evading attacks.
+tutorial/page_074/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:74;eid:0;line:0	cp932	0		◆２６：攻撃が当たらない！		◆27：I'm dying too much... I can't defeat the boss...
+tutorial/page_074/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:74;eid:0;line:2	cp932	0	@3r @0r	一番地味で確実な方法は@3rレベル@0rを上げることです。		First, look over your party. A well-balanced team is preferable, containing
+tutorial/page_074/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:74;eid:0;line:3	cp932	0	@3r @0r	敵より素早くなれば（@3rＡＧＩ@0rの値が高ければ）、攻撃は当たりやすくなります。		a physical fighter, a spell caster, a healer, and a treasure expert.
+tutorial/page_074/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:74;eid:0;line:5	cp932	0	@3r @0r @3r @0r	次に、こちらの命中を上げる@3rヒット@0r系、敵の回避を下げる@3rスロー@0r系のスペルを		can use the Divinity @3rFlash Escape@0r. It's wise to buy some
+tutorial/page_074/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:74;eid:0;line:6	cp932	0	@3r @0r	使ってみましょう。@3r±１０まで重ねがけ@0rできるので何度も使うのがポイントです。		@3rSmoke Bombs@0r at Gillius' Shop.
+tutorial/page_074/line_07	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:74;eid:0;line:7	cp932	0		同じ効果を持つアイテムを使えば、スペルを使えない仲間でも力になります。		
+tutorial/page_074/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:74;eid:0;line:9	cp932	0	@3r @0r	また、神気スキルの@3r地竜の手@0rも非常に有効です。		Exiting the labyrinth will reset the necessary amount of morale. Earn that by 
+tutorial/page_074/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:74;eid:0;line:10	cp932	0		敵の命中・回避を同時に下げるので、こちらの攻撃が当たりやすくなると同時に		defeating nearby enemies. Also, if your back row members die, then you should
+tutorial/page_074/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:74;eid:0;line:11	cp932	0		敵からの攻撃が当たりにくくなります。		consider job changing. Make the member a front row fighter first, then
+tutorial/page_075/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:75;eid:0;line:0	cp932	0		◆２７：死んでばかりで先に進めない……ボスが倒せない……		◆28：If you feel like giving up...
+tutorial/page_075/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:75;eid:0;line:2	cp932	0		まずはパーティを見直しましょう。物理・スペル攻撃、回復、宝箱の罠識別など、		If it is too difficult and you can't progress...
+tutorial/page_075/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:75;eid:0;line:3	cp932	0		一通りの事ができるバランス型のパーティ編制がお勧めです。		Go to Gillius' Shop and buy a @3rMagic Stone@0r.
+tutorial/page_075/line_04	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:75;eid:0;line:4	cp932	0		最初のうちは無理をせずに倒せる敵を倒しましょう。常に最低限の士気を保ち、		
+tutorial/page_075/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:75;eid:0;line:5	cp932	0		神気スキルの「閃光退却」をいつでも使えるようにしておくことも重要です。		And if you sacrifice it to the @3rGrand Magic Stone@0r at the Guild...
+tutorial/page_075/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:75;eid:0;line:6	cp932	0		ギリウスの店で「けむり玉」を買っておくのもいいでしょう。		Your problems will be slightly better.
+tutorial/page_075/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:75;eid:0;line:8	cp932	0		迷宮ではあまり奥に進まず、出入口の待ち伏せポイントで宝箱を狙いましょう。		However, this item is rare and limited.
+tutorial/page_075/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:75;eid:0;line:9	cp932	0		迷宮を出入りする事で必要な士気の量も戻ります。士気は近くの敵で補いましょう。		It's not something you can use all the time, so please keep that in mind.
+tutorial/page_075/line_10	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:75;eid:0;line:10	cp932	0		また、後衛が倒れる時は転職を考えましょう。一度前衛クラスにしてから		
+tutorial/page_075/line_11	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:75;eid:0;line:11	cp932	0		後衛クラスに戻せば、重い鎧を着られるようになります。		
+tutorial/page_076/line_00	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:76;eid:0;line:0	cp932	0		◆２８：心が折れたら……		
+tutorial/page_076/line_02	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:76;eid:0;line:2	cp932	0		どうしても難しくて先へ進めない……		
+tutorial/page_076/line_03	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:76;eid:0;line:3	cp932	0	@3r @0r	そんな時は、ギリウスの店で売っている@3r蝶の魔石@0rを買ってみましょう。		
+tutorial/page_076/line_05	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:76;eid:0;line:5	cp932	0	@3r @0r	それをギルドの回廊にある@3r大魔石@0rに捧げれば……		
+tutorial/page_076/line_06	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:76;eid:0;line:6	cp932	0		きっと貴方の悩みも、少しは軽くなることでしょう。		
+tutorial/page_076/line_08	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:76;eid:0;line:8	cp932	0	@3r @0r	ただし、@3r蝶の魔石@0rは在庫に限りのある貴重品です。		
+tutorial/page_076/line_09	03_tutorial_jp	romfs_v101/help/tutorial_jp.dat	page:76;eid:0;line:9	cp932	0		そう何度も使えないことを憶えておいてください。		
