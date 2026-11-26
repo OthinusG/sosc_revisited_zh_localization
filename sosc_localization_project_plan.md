@@ -41,12 +41,12 @@ Batch numbers use 1-based data row positions within each module TSV, excluding t
 
 ### 02_tablepack_jp
 
-- [ ] 02.01 | Rows 1–370 | 370 records | `table/board.dat/0001/title` → `table/class.dat/0010/talent_6`
-- [ ] 02.02 | Rows 371–1,366 | 996 records | `table/enemy.dat/0000/name` → `table/enemy.dat/0171/action_36`
-- [ ] 02.03 | Rows 1,367–1,898 | 532 records | `table/enemy.dat/0172/name` → `table/floor.dat/0089/hazard_3`
-- [ ] 02.04 | Rows 1,899–2,897 | 999 records | `table/item.dat/0000/name` → `table/item.dat/0332/desc`
-- [ ] 02.05 | Rows 2,898–3,896 | 999 records | `table/item.dat/0333/name` → `table/item.dat/0665/desc`
-- [ ] 02.06 | Rows 3,897–4,661 | 765 records | `table/item.dat/0666/name` → `table/preset.dat/0006/nickname`
+- [x] 02.01 | Rows 1–370 | 370 records | `table/board.dat/0001/title` → `table/class.dat/0010/talent_6`
+- [x] 02.02 | Rows 371–1,366 | 996 records | `table/enemy.dat/0000/name` → `table/enemy.dat/0171/action_36`
+- [x] 02.03 | Rows 1,367–1,898 | 532 records | `table/enemy.dat/0172/name` → `table/floor.dat/0089/hazard_3`
+- [x] 02.04 | Rows 1,899–2,897 | 999 records | `table/item.dat/0000/name` → `table/item.dat/0332/desc`
+- [x] 02.05 | Rows 2,898–3,896 | 999 records | `table/item.dat/0333/name` → `table/item.dat/0665/desc`
+- [x] 02.06 | Rows 3,897–4,661 | 765 records | `table/item.dat/0666/name` → `table/preset.dat/0006/nickname`
 
 ### 03_tutorial_jp
 
@@ -59,4 +59,4 @@ Batch numbers use 1-based data row positions within each module TSV, excluding t
 
 ### 05_readme_jp
 
-- [ ] 05.01 | Rows 1–33 | 33 records | `readme/picturegate/line_001` → `readme/picturegate/line_039`
+- [x] 05.01 | Rows 1–33 | 33 records | `readme/picturegate/line_001` → `readme/picturegate/line_039`
